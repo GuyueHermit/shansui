@@ -140,6 +140,7 @@ urls   1 个字面 http(s) 字符串（古籍来源说明文字），0 个外部
 - 场景引擎自检：`previews/scene/qa.json` **19/19 PASS**（live FPS、tap 三区、reducedMotion、DPR2、390×844@2、确定性、renderStill、getSceneMeta 24 项）。
 - 24 帧 capture 全量渲染：`previews/scene/all/*.png`（1440×900，0 console error；首帧 85–199 ms，含静态层预渲染）。单帧合计约 50 MB，未入库；总览见 [`previews/scene/sheet/overview.png`](previews/scene/sheet/overview.png)，运行 `node tools/scene-render-all.mjs` 可重新生成。
 - 影片：`tools/film.mjs` 录屏 + 品红同步帧对齐离线配乐 + ffmpeg H.264/AAC 封装；`previews/film/film-info.json` 记录同步参数，`previews/film/film-sheet.png` 为 13 帧抽查；换候点与配乐逐点对齐（±0.1–0.2 s）。
+- **线上部署验收**（2026-12-14，GitHub Pages）：`node tools/live-check.mjs` 真实访问 <https://guyuehermit.github.io/shansui/> → [`previews/deploy/live-check.json`](previews/deploy/live-check.json) **`pass: true`** —— 入山 → 大雪（音频 `running`，events 8，soundOn）→ 下一候冬至 → 存帧 1600×1000 → 直链 `?capture=1&term=chunfen`（春分，`tone=light`，canonical / og:image 正确）；全程 3 个同源请求、0 失败请求、0 console/page error。`og-cover.png`（image/png，866,458 B）、成片 mp4（video/mp4，27,070,399 B）、截图均 200 可访问。
 
 ---
 
@@ -186,6 +187,7 @@ shansui/
 │  ├─ scene/sheet/overview.png  24 景联系表（1600×1819）
 │  ├─ audio/                    demo / 四季 / 精选 WAV、分析图、lab、livecheck（film84 未入库，可再生）
 │  ├─ qa/                       QA 报告（report.json；截图未入库，可再生）
+│  ├─ deploy/                   线上部署验收 live-check.json
 │  └─ content/                  内容校验脚本
 ├─ src/
 │  ├─ terms.js                  24 候数据：日期、诗、三候、山记、拼音、英文
@@ -195,7 +197,7 @@ shansui/
 │  ├─ poster.js                 1600×1000 山岁帖离屏绘制
 │  ├─ styles.css / index.html   界面与版式
 │  └─ dev.html / dev.js         场景开发预览页（仅开发用）
-├─ tools/                       build/qa/gallery/shot/film/audio/scene/og-cover 等自动化脚本
+├─ tools/                       build/qa/gallery/shot/film/audio/scene/og-cover/live-check 等自动化脚本
 ├─ docs/content-notes.md        逐条内容来源、考异与取舍
 ├─ assets/fonts/                字体源文件与子集产物
 └─ build.mjs                    单文件打包（esbuild + 字体子集内联）
