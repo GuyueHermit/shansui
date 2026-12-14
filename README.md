@@ -42,7 +42,7 @@
 | 点击老树 / 岛屿 | 花、叶、雪、萤火落下（随节气） |
 | `S` 或「存帧」 | 把当前一候渲染成 1600×1000 的「山岁帖」明信片并下载 PNG |
 | `?` / `H` 或「关于」 | 快捷键、日期与考据说明、作品说明 |
-| URL `?term=chunfen` | 深链直达某一候（`lichun` … `dahan`） |
+| URL `?term=chunfen&skipintro=1` | 深链直达某一候画面（`lichun` … `dahan`；只带 `?term=` 则停在以该候为默认画面的入山页） |
 | URL `?capture=1` | 确定性首帧模式（供截图/海报/影片使用，无界面动画） |
 
 移动端（390×844）亦已适配：布局重排、年轮触控、山岁帖自适应；24 候全部通过无重叠审计。
@@ -210,8 +210,9 @@ shansui/
 
 **直接分享网页**：<https://guyuehermit.github.io/shansui/>（任何用户点开即用，无需登录；手机端自动重排）。
 
-深链某一候（发帖时可直接指向一个画面）：`?term=daxue`（大雪）、`?term=chunfen`（春分）、`?term=jingzhe`（惊蛰）、`?term=xiaoman`（小满）、`?term=dashu`（大暑）……
-完整 id 见 `src/terms.js`；例如 <https://guyuehermit.github.io/shansui/?term=chunfen>。
+深链某一候画面（发帖时可直接指向一个画面）：`?term=daxue&skipintro=1`（大雪）、`?term=chunfen&skipintro=1`（春分）、`?term=jingzhe&skipintro=1`（惊蛰）、`?term=xiaoman&skipintro=1`（小满）、`?term=dashu&skipintro=1`（大暑）……
+完整 id 见 `src/terms.js`；例如 <https://guyuehermit.github.io/shansui/?term=chunfen&skipintro=1>（直接入画）。
+只带 `?term=chunfen` 则先停在入山页、并以该候为默认画面——同样可以分享，只是多一次点击。
 
 **推荐配文（可直接复制）**：
 

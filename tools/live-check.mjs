@@ -93,6 +93,20 @@ results.chunfen = await page.evaluate(() => ({
   ogImage: document.querySelector('meta[property="og:image"]')?.content || null,
 }));
 
+// 3) 深链直达画面（?term=…&skipintro=1，不经过入山页）
+await page.goto(LIVE + '?term=chunfen&skipintro=1', { waitUntil: 'load', timeout: 60000 });
+await page.waitForTimeout(2200);
+await page.screenshot({ path: path.join(OUT, 'live-06-deeplink.png') });
+results.deeplink = await page.evaluate(() => {
+  const s = window.SHANSUI?.state || {};
+  return {
+    introHidden: document.querySelector('#intro')?.hidden === true,
+    entered: s.entered, term: s.index,
+    frameText: document.querySelector('#term-name')?.textContent?.trim() || '',
+    tone: document.body.dataset.tone || null,
+  };
+});
+
 results.network = {
   requestCount,
   origins: [...origins],
@@ -107,11 +121,12 @@ results.pass = (
   results.afterEnter.mainVisible && results.afterNext.term === (results.afterEnter.term + 1) % 24 &&
   results.postcard.imgW === 1600 && results.postcard.imgH === 1000 &&
   results.chunfen.frameText.includes('春分') &&
+  results.deeplink.introHidden && results.deeplink.entered && results.deeplink.frameText.includes('春分') &&
   consoleErrors.length === 0 && pageErrors.length === 0 &&
   failedRequests.length === 0 && badResponses.length === 0
 );
 
 fs.writeFileSync(path.join(DEPLOY, 'live-check.json'), JSON.stringify({ live: LIVE, at: new Date().toISOString(), results }, null, 2));
-console.log(JSON.stringify({ pass: results.pass, intro: results.intro, afterEnter: results.afterEnter, afterNext: results.afterNext, postcard: results.postcard, chunfen: results.chunfen, network: results.network }, null, 2));
+console.log(JSON.stringify({ pass: results.pass, intro: results.intro, afterEnter: results.afterEnter, afterNext: results.afterNext, postcard: results.postcard, chunfen: results.chunfen, deeplink: results.deeplink, network: results.network }, null, 2));
 await browser.close();
 process.exit(results.pass ? 0 : 1);

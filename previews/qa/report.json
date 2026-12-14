@@ -1,6 +1,6 @@
 {
   "target": "dist/index.html",
-  "at": "2026-12-14T14:36:20.308Z",
+  "at": "2026-12-14T14:46:41.502Z",
   "passed": 33,
   "failed": 0,
   "results": [
@@ -27,7 +27,7 @@
     {
       "name": "scheduler keeps producing notes",
       "ok": true,
-      "detail": "9 → 11"
+      "detail": "8 → 12"
     },
     {
       "name": "sound button reflects sound-on",
