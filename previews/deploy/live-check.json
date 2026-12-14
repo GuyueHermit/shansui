@@ -1,6 +1,6 @@
 {
   "live": "https://guyuehermit.github.io/shansui/",
-  "at": "2026-12-14T14:43:09.607Z",
+  "at": "2026-12-14T14:48:41.931Z",
   "results": {
     "intro": {
       "title": "山岁 · 同一座山，二十四次",
@@ -22,10 +22,10 @@
         "disposed": false,
         "term": "daxue",
         "ctxState": "running",
-        "currentTime": 3.021333333333333,
-        "events": 8,
+        "currentTime": 3.008,
+        "events": 9,
         "lastError": null,
-        "cacheSize": 9,
+        "cacheSize": 11,
         "timers": {
           "tick": true,
           "suspend": false
@@ -53,8 +53,15 @@
       "canonical": "https://guyuehermit.github.io/shansui/",
       "ogImage": "https://guyuehermit.github.io/shansui/og-cover.png"
     },
+    "deeplink": {
+      "introHidden": true,
+      "entered": true,
+      "term": 3,
+      "frameText": "春分",
+      "tone": "light"
+    },
     "network": {
-      "requestCount": 3,
+      "requestCount": 4,
       "origins": [
         "https://guyuehermit.github.io"
       ],
@@ -62,7 +69,7 @@
       "badResponses": [],
       "consoleErrors": [],
       "pageErrors": [],
-      "elapsedMs": 13507
+      "elapsedMs": 16788
     },
     "pass": true
   }

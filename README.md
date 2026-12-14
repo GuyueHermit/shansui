@@ -140,7 +140,7 @@ urls   1 个字面 http(s) 字符串（古籍来源说明文字），0 个外部
 - 场景引擎自检：`previews/scene/qa.json` **19/19 PASS**（live FPS、tap 三区、reducedMotion、DPR2、390×844@2、确定性、renderStill、getSceneMeta 24 项）。
 - 24 帧 capture 全量渲染：`previews/scene/all/*.png`（1440×900，0 console error；首帧 85–199 ms，含静态层预渲染）。单帧合计约 50 MB，未入库；总览见 [`previews/scene/sheet/overview.png`](previews/scene/sheet/overview.png)，运行 `node tools/scene-render-all.mjs` 可重新生成。
 - 影片：`tools/film.mjs` 录屏 + 品红同步帧对齐离线配乐 + ffmpeg H.264/AAC 封装；`previews/film/film-info.json` 记录同步参数，`previews/film/film-sheet.png` 为 13 帧抽查；换候点与配乐逐点对齐（±0.1–0.2 s）。
-- **线上部署验收**（2026-12-14，GitHub Pages）：`node tools/live-check.mjs` 真实访问 <https://guyuehermit.github.io/shansui/> → [`previews/deploy/live-check.json`](previews/deploy/live-check.json) **`pass: true`** —— 入山 → 大雪（音频 `running`，events 8，soundOn）→ 下一候冬至 → 存帧 1600×1000 → 直链 `?capture=1&term=chunfen`（春分，`tone=light`，canonical / og:image 正确）；全程 3 个同源请求、0 失败请求、0 console/page error。`og-cover.png`（image/png，866,458 B）、成片 mp4（video/mp4，27,070,399 B）、截图均 200 可访问。
+- **线上部署验收**（2026-12-14，GitHub Pages）：`node tools/live-check.mjs` 真实访问 <https://guyuehermit.github.io/shansui/> → [`previews/deploy/live-check.json`](previews/deploy/live-check.json) **`pass: true`** —— 入山 → 大雪（音频 `running`，events 8，soundOn）→ 下一候冬至 → 存帧 1600×1000 → 直链 `?capture=1&term=chunfen`（春分，`tone=light`，canonical / og:image 正确）→ 深链 `?term=chunfen&skipintro=1` 直接入画（`introHidden`、`entered`、春分、`tone=light`）；全程 4 个同源请求、0 外部请求、0 失败请求、0 console/page error。`og-cover.png`（image/png，866,458 B）、成片 mp4（video/mp4，27,070,399 B）、截图均 200 可访问。
 
 ---
 
