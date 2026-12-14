@@ -1,0 +1,512 @@
+{
+  "file": "sanshui-highlights.wav",
+  "label": "highlights",
+  "sampleRate": 48000,
+  "channels": 2,
+  "bits": 16,
+  "seconds": 50.1,
+  "samples": 2404800,
+  "bytes": 9619244,
+  "peak": 0.55829,
+  "peakDb": -5.06,
+  "peakL": 0.54959,
+  "peakR": 0.55829,
+  "peakTime": 25.365,
+  "rms": 0.08656,
+  "rmsDb": -21.25,
+  "rmsL": 0.0858,
+  "rmsR": 0.08732,
+  "rmsLdb": -21.33,
+  "rmsRdb": -21.18,
+  "crestDb": 16.19,
+  "clip": 0,
+  "nearClip": 0,
+  "dcL": -0.0,
+  "dcR": -1e-06,
+  "lufs": -18.56,
+  "stereo": {
+    "balanceDb": -0.15,
+    "corr": 0.386,
+    "midRms": 0.07206,
+    "sideRms": 0.04796,
+    "sideMidDb": -3.54
+  },
+  "shortTermRms": {
+    "max1sDb": -19.32,
+    "max1sAt": 25.25,
+    "min1sDb": -38.68,
+    "min1sAt": 49.5,
+    "max3sDb": -20.72
+  },
+  "quiet": {
+    "thresholdDb": -45.0,
+    "longestSeconds": 0.4,
+    "runs": [
+      [
+        0.12,
+        0.4
+      ],
+      [
+        49.88,
+        0.35
+      ]
+    ]
+  },
+  "bands": {
+    "sub <60": 5.63,
+    "low 60–150": 26.94,
+    "lowmid 150–400": 32.48,
+    "mid 400–1k": 20.29,
+    "uppermid 1k–2.5k": 8.35,
+    "presence 2.5k–6k": 4.72,
+    "air 6k–16k": 1.59
+  },
+  "bandsEnergy": [
+    3677.0931,
+    17605.0674,
+    21222.1803,
+    13260.204,
+    5458.7741,
+    3085.1007,
+    1036.5342
+  ],
+  "spectralCentroidHz": 678.3,
+  "spectralFlatness": 0.1328,
+  "onsets": {
+    "count": 156,
+    "perSecond": 3.11
+  },
+  "terms": [
+    {
+      "id": "lichun",
+      "name": "立春",
+      "season": "spring",
+      "t0": 0.0,
+      "t1": 5.3,
+      "rmsDb": -24.29,
+      "peakDb": -7.87,
+      "centroidHz": 534.2,
+      "flatness": 0.0369,
+      "bandsPct": [
+        0.13,
+        38.05,
+        24.21,
+        25.72,
+        8.03,
+        3.56,
+        0.3
+      ],
+      "onsets": 13
+    },
+    {
+      "id": "jingzhe",
+      "name": "惊蛰",
+      "season": "spring",
+      "t0": 5.3,
+      "t1": 9.1,
+      "rmsDb": -21.13,
+      "peakDb": -5.54,
+      "centroidHz": 475.2,
+      "flatness": 0.0887,
+      "bandsPct": [
+        26.35,
+        20.62,
+        29.79,
+        11.84,
+        7.5,
+        3.12,
+        0.79
+      ],
+      "onsets": 12
+    },
+    {
+      "id": "qingming",
+      "name": "清明",
+      "season": "spring",
+      "t0": 9.1,
+      "t1": 12.9,
+      "rmsDb": -23.43,
+      "peakDb": -7.93,
+      "centroidHz": 805.2,
+      "flatness": 0.1601,
+      "bandsPct": [
+        0.31,
+        32.39,
+        29.84,
+        22.39,
+        7.0,
+        5.42,
+        2.66
+      ],
+      "onsets": 17
+    },
+    {
+      "id": "lixia",
+      "name": "立夏",
+      "season": "summer",
+      "t0": 12.9,
+      "t1": 16.7,
+      "rmsDb": -22.72,
+      "peakDb": -5.71,
+      "centroidHz": 755.5,
+      "flatness": 0.0711,
+      "bandsPct": [
+        0.2,
+        20.4,
+        35.42,
+        24.43,
+        12.73,
+        6.02,
+        0.8
+      ],
+      "onsets": 8
+    },
+    {
+      "id": "mangzhong",
+      "name": "芒种",
+      "season": "summer",
+      "t0": 16.7,
+      "t1": 20.5,
+      "rmsDb": -22.55,
+      "peakDb": -7.36,
+      "centroidHz": 841.9,
+      "flatness": 0.1596,
+      "bandsPct": [
+        0.17,
+        28.09,
+        28.18,
+        23.21,
+        11.63,
+        6.63,
+        2.09
+      ],
+      "onsets": 14
+    },
+    {
+      "id": "xiazhi",
+      "name": "夏至",
+      "season": "summer",
+      "t0": 20.5,
+      "t1": 24.3,
+      "rmsDb": -22.38,
+      "peakDb": -5.97,
+      "centroidHz": 841.6,
+      "flatness": 0.079,
+      "bandsPct": [
+        0.05,
+        12.26,
+        43.54,
+        24.27,
+        10.51,
+        7.61,
+        1.76
+      ],
+      "onsets": 12
+    },
+    {
+      "id": "dashu",
+      "name": "大暑",
+      "season": "summer",
+      "t0": 24.3,
+      "t1": 28.1,
+      "rmsDb": -20.99,
+      "peakDb": -5.06,
+      "centroidHz": 774.1,
+      "flatness": 0.2055,
+      "bandsPct": [
+        19.64,
+        26.29,
+        22.74,
+        15.93,
+        7.43,
+        5.01,
+        2.96
+      ],
+      "onsets": 19
+    },
+    {
+      "id": "liqiu",
+      "name": "立秋",
+      "season": "autumn",
+      "t0": 28.1,
+      "t1": 31.9,
+      "rmsDb": -23.54,
+      "peakDb": -6.58,
+      "centroidHz": 694.1,
+      "flatness": 0.0952,
+      "bandsPct": [
+        0.43,
+        18.69,
+        46.72,
+        15.51,
+        9.9,
+        7.96,
+        0.79
+      ],
+      "onsets": 12
+    },
+    {
+      "id": "bailu",
+      "name": "白露",
+      "season": "autumn",
+      "t0": 31.9,
+      "t1": 35.7,
+      "rmsDb": -22.61,
+      "peakDb": -6.99,
+      "centroidHz": 612.1,
+      "flatness": 0.0769,
+      "bandsPct": [
+        0.29,
+        19.36,
+        39.39,
+        28.76,
+        7.49,
+        4.01,
+        0.69
+      ],
+      "onsets": 16
+    },
+    {
+      "id": "qiufen",
+      "name": "秋分",
+      "season": "autumn",
+      "t0": 35.7,
+      "t1": 39.5,
+      "rmsDb": -23.59,
+      "peakDb": -8.63,
+      "centroidHz": 525.9,
+      "flatness": 0.0479,
+      "bandsPct": [
+        0.19,
+        23.12,
+        40.54,
+        25.46,
+        6.91,
+        3.47,
+        0.3
+      ],
+      "onsets": 8
+    },
+    {
+      "id": "daxue",
+      "name": "大雪",
+      "season": "winter",
+      "t0": 39.5,
+      "t1": 43.3,
+      "rmsDb": -22.44,
+      "peakDb": -8.33,
+      "centroidHz": 782.1,
+      "flatness": 0.1148,
+      "bandsPct": [
+        1.3,
+        34.02,
+        33.18,
+        16.88,
+        8.11,
+        3.33,
+        3.18
+      ],
+      "onsets": 11
+    },
+    {
+      "id": "dongzhi",
+      "name": "冬至",
+      "season": "winter",
+      "t0": 43.3,
+      "t1": 47.1,
+      "rmsDb": -22.69,
+      "peakDb": -7.91,
+      "centroidHz": 489.3,
+      "flatness": 0.0577,
+      "bandsPct": [
+        2.29,
+        50.85,
+        21.05,
+        17.84,
+        4.91,
+        1.54,
+        1.53
+      ],
+      "onsets": 14
+    }
+  ],
+  "timeline": {
+    "intro": 1.5,
+    "secondsPerTerm": 3.8,
+    "tail": 3.0,
+    "ids": [
+      "lichun",
+      "jingzhe",
+      "qingming",
+      "lixia",
+      "mangzhong",
+      "xiazhi",
+      "dashu",
+      "liqiu",
+      "bailu",
+      "qiufen",
+      "daxue",
+      "dongzhi"
+    ]
+  },
+  "termRms": {
+    "min": -24.29,
+    "max": -20.99,
+    "mean": -22.7,
+    "spread": 3.3
+  },
+  "boundaryJumps": [
+    {
+      "t": 5.3,
+      "to": "jingzhe",
+      "jump05": 1.96,
+      "jump10": 3.3
+    },
+    {
+      "t": 9.1,
+      "to": "qingming",
+      "jump05": -1.98,
+      "jump10": -1.33
+    },
+    {
+      "t": 12.9,
+      "to": "lixia",
+      "jump05": 0.76,
+      "jump10": 3.97
+    },
+    {
+      "t": 16.7,
+      "to": "mangzhong",
+      "jump05": 4.19,
+      "jump10": 1.69
+    },
+    {
+      "t": 20.5,
+      "to": "xiazhi",
+      "jump05": 3.93,
+      "jump10": 3.03
+    },
+    {
+      "t": 24.3,
+      "to": "dashu",
+      "jump05": 4.23,
+      "jump10": 3.46
+    },
+    {
+      "t": 28.1,
+      "to": "liqiu",
+      "jump05": -2.12,
+      "jump10": -0.07
+    },
+    {
+      "t": 31.9,
+      "to": "bailu",
+      "jump05": 2.12,
+      "jump10": 1.28
+    },
+    {
+      "t": 35.7,
+      "to": "qiufen",
+      "jump05": 1.06,
+      "jump10": 1.5
+    },
+    {
+      "t": 39.5,
+      "to": "daxue",
+      "jump05": 4.65,
+      "jump10": 5.76
+    },
+    {
+      "t": 43.3,
+      "to": "dongzhi",
+      "jump05": 0.6,
+      "jump10": 2.49
+    }
+  ],
+  "boundaryJumpMax": {
+    "abs05": 4.65,
+    "abs10": 5.76,
+    "at": 39.5,
+    "to": "daxue"
+  },
+  "abrupt": {
+    "thresholdDb": 3.0,
+    "max": 3.97,
+    "events": [
+      {
+        "t": 38.25,
+        "delta": -3.97
+      },
+      {
+        "t": 37.75,
+        "delta": 3.77
+      },
+      {
+        "t": 14.25,
+        "delta": -3.58
+      },
+      {
+        "t": 28.75,
+        "delta": 3.2
+      },
+      {
+        "t": 22.5,
+        "delta": 3.03
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "RMS in [-23,-17] dBFS",
+      "ok": true,
+      "detail": "-21.25 dBFS"
+    },
+    {
+      "name": "peak < -3 dBFS",
+      "ok": true,
+      "detail": "-5.06 dBFS @ 25.365s"
+    },
+    {
+      "name": "no clipping",
+      "ok": true,
+      "detail": "clip=0, nearClip=0"
+    },
+    {
+      "name": "|DC| < 0.002",
+      "ok": true,
+      "detail": "L -0.00000 R -0.00000"
+    },
+    {
+      "name": "boundary jump <= 6 dB",
+      "ok": true,
+      "detail": "max |Δ| 4.65 dB (0.5s) / 5.76 dB (1.0s) @ 39.5s → daxue"
+    },
+    {
+      "name": "no quiet > 8 s",
+      "ok": true,
+      "detail": "longest 0.40s"
+    },
+    {
+      "name": "short-term 1s RMS < -12 dBFS",
+      "ok": true,
+      "detail": "max 1s -19.32 dBFS @ 25.25s"
+    },
+    {
+      "name": "stereo width (corr<0.98, side/mid > -16 dB)",
+      "ok": true,
+      "detail": "corr 0.39, side/mid -3.54 dB, bal -0.15 dB"
+    },
+    {
+      "name": "term RMS spread <= 6 dB",
+      "ok": true,
+      "detail": "-24.29…-20.99 dBFS"
+    },
+    {
+      "name": "LUFS within -23…-17",
+      "ok": true,
+      "detail": "-18.56 LUFS"
+    }
+  ],
+  "allOk": true,
+  "metaUsed": true
+}

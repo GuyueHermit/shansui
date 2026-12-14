@@ -1,0 +1,942 @@
+{
+  "startedAt": "2026-12-14T14:24:19.463Z",
+  "phases": {
+    "A": {
+      "checks": [
+        {
+          "name": "lab ready & createSoundscape exported",
+          "ok": true,
+          "detail": "24 terms"
+        },
+        {
+          "name": "setTerm/tap before start: no ctx, no events, no throw",
+          "ok": true,
+          "detail": "{\"term\":\"yushui\",\"ctx\":\"none\",\"events\":0}"
+        },
+        {
+          "name": "real click on 入山 → ctx running",
+          "ok": true,
+          "detail": "{\"ctx\":\"running\",\"running\":true,\"term\":\"yushui\"}"
+        },
+        {
+          "name": "events flowing after start",
+          "ok": true,
+          "detail": "events 2→13 in 4.6s; cache=14; tick=true"
+        },
+        {
+          "name": "context clock advancing",
+          "ok": true,
+          "detail": "currentTime 0.63→4.73"
+        },
+        {
+          "name": "setTerm qingming applied & events continue (bell + notes)",
+          "ok": true,
+          "detail": "term=qingming, events 13→19, running=true"
+        },
+        {
+          "name": "setTerm mid-fade: still running",
+          "ok": true,
+          "detail": "running=true"
+        },
+        {
+          "name": "second setTerm xiazhi applied",
+          "ok": true,
+          "detail": "term=xiazhi, events 19→27"
+        },
+        {
+          "name": "setTerm instant works",
+          "ok": true,
+          "detail": "term=daxue"
+        },
+        {
+          "name": "tap(water) spawns droplet(s)",
+          "ok": true,
+          "detail": "Δevents=4"
+        },
+        {
+          "name": "tap(tree) spawns rustle/chime",
+          "ok": true,
+          "detail": "Δevents=2"
+        },
+        {
+          "name": "tap(other) spawns tick",
+          "ok": true,
+          "detail": "Δevents=1"
+        },
+        {
+          "name": "setMuted(true) → isMuted true / state.muted true",
+          "ok": true,
+          "detail": "muted=true"
+        },
+        {
+          "name": "tap ignored while muted",
+          "ok": true,
+          "detail": "4 taps Δevents=1 (ambient control Δ=0)"
+        },
+        {
+          "name": "setMuted(false) → unmuted & events resume",
+          "ok": true,
+          "detail": "events 39→41"
+        },
+        {
+          "name": "page hidden → scheduler stops, master fades, ctx suspends (after ~0.44s)",
+          "ok": true,
+          "detail": "hidden=true, running=false, ctx=suspended, tick=false"
+        },
+        {
+          "name": "no events generated while hidden",
+          "ok": true,
+          "detail": "events 42→42 over 1.4s"
+        },
+        {
+          "name": "page visible again → resumes & events continue",
+          "ok": true,
+          "detail": "running=true, ctx=running, events 42→46"
+        },
+        {
+          "name": "stop() → started/running false, ctx suspended, tick timer cleared",
+          "ok": true,
+          "detail": "{\"started\":false,\"running\":false,\"ctx\":\"suspended\",\"tick\":false}"
+        },
+        {
+          "name": "no events after stop",
+          "ok": true,
+          "detail": "events 46→46"
+        },
+        {
+          "name": "events before stop were flowing",
+          "ok": true,
+          "detail": "events=46"
+        },
+        {
+          "name": "restart() after stop → running & events resume",
+          "ok": true,
+          "detail": "ctx=running, events 46→52"
+        },
+        {
+          "name": "rapid setTerm churn: term correct, still running, no error",
+          "ok": true,
+          "detail": "term=guyu, events=68, lastError=null"
+        },
+        {
+          "name": "dispose() → disposed true, ctx closed, timers cleared",
+          "ok": true,
+          "detail": "{\"disposed\":true,\"ctx\":\"closed\",\"timers\":{\"tick\":false,\"suspend\":false}}"
+        },
+        {
+          "name": "start() after dispose rejects with readable error (catchable, not uncaught)",
+          "ok": true,
+          "detail": "[audio] soundscape disposed"
+        },
+        {
+          "name": "tap/setTerm/setMuted/dispose after dispose are safe no-ops",
+          "ok": true,
+          "detail": "events 68→68"
+        },
+        {
+          "name": "fresh soundscape after dispose: click 入山 → running & events",
+          "ok": true,
+          "detail": "{\"ctx\":\"running\",\"events\":1}"
+        },
+        {
+          "name": "no console errors / pageerrors / unhandled rejections in phase A",
+          "ok": true,
+          "detail": "{\"uncaught\":[],\"pageErrs\":[]}"
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "pre-start",
+          "t": 1797258260057,
+          "state": {
+            "started": false,
+            "running": false,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "yushui",
+            "ctxState": "none",
+            "currentTime": 0,
+            "events": 0,
+            "lastError": null,
+            "cacheSize": 0,
+            "timers": {
+              "tick": false,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "before-setTerm",
+          "t": 1797258264912,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "yushui",
+            "ctxState": "running",
+            "currentTime": 4.730666666666667,
+            "events": 13,
+            "lastError": null,
+            "cacheSize": 14,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "setTerm+0.9s",
+          "t": 1797258265834,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "qingming",
+            "ctxState": "running",
+            "currentTime": 5.650666666666667,
+            "events": 16,
+            "lastError": null,
+            "cacheSize": 16,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "setTerm+3.1s",
+          "t": 1797258268049,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "qingming",
+            "ctxState": "running",
+            "currentTime": 7.872,
+            "events": 19,
+            "lastError": null,
+            "cacheSize": 16,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "setTerm xiazhi +2.8s",
+          "t": 1797258270853,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "xiazhi",
+            "ctxState": "running",
+            "currentTime": 10.672,
+            "events": 27,
+            "lastError": null,
+            "cacheSize": 23,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "setTerm instant daxue",
+          "t": 1797258271770,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 11.592,
+            "events": 29,
+            "lastError": null,
+            "cacheSize": 25,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "before-tap",
+          "t": 1797258272374,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 12.192,
+            "events": 30,
+            "lastError": null,
+            "cacheSize": 25,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "tap water",
+          "t": 1797258272838,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 12.656,
+            "events": 34,
+            "lastError": null,
+            "cacheSize": 28,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "tap tree",
+          "t": 1797258273319,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 13.138666666666667,
+            "events": 36,
+            "lastError": null,
+            "cacheSize": 31,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "tap other",
+          "t": 1797258273780,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 13.6,
+            "events": 37,
+            "lastError": null,
+            "cacheSize": 32,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "muted",
+          "t": 1797258274291,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": true,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 14.112,
+            "events": 38,
+            "lastError": null,
+            "cacheSize": 32,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "muted-control",
+          "t": 1797258274758,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": true,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 14.578666666666667,
+            "events": 38,
+            "lastError": null,
+            "cacheSize": 32,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "muted+tap",
+          "t": 1797258275221,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": true,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 15.04,
+            "events": 39,
+            "lastError": null,
+            "cacheSize": 33,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "unmuted",
+          "t": 1797258276630,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 16.450666666666667,
+            "events": 41,
+            "lastError": null,
+            "cacheSize": 34,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "visible+2.2s",
+          "t": 1797258282556,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 20.301333333333332,
+            "events": 46,
+            "lastError": null,
+            "cacheSize": 37,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "before-stop",
+          "t": 1797258282557,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 20.301333333333332,
+            "events": 46,
+            "lastError": null,
+            "cacheSize": 37,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "stopped+1.4s",
+          "t": 1797258285394,
+          "state": {
+            "started": false,
+            "running": false,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "suspended",
+            "currentTime": 21.970666666666666,
+            "events": 46,
+            "lastError": null,
+            "cacheSize": 37,
+            "timers": {
+              "tick": false,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "stopped+2.1s",
+          "t": 1797258286104,
+          "state": {
+            "started": false,
+            "running": false,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "suspended",
+            "currentTime": 21.970666666666666,
+            "events": 46,
+            "lastError": null,
+            "cacheSize": 37,
+            "timers": {
+              "tick": false,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "restart+2.2s",
+          "t": 1797258288334,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 24.192,
+            "events": 52,
+            "lastError": null,
+            "cacheSize": 38,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "after-churn",
+          "t": 1797258290693,
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "guyu",
+            "ctxState": "running",
+            "currentTime": 26.552,
+            "events": 68,
+            "lastError": null,
+            "cacheSize": 42,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "disposed+0.7s",
+          "t": 1797258291403,
+          "state": {
+            "started": false,
+            "running": false,
+            "muted": false,
+            "hidden": false,
+            "disposed": true,
+            "term": "guyu",
+            "ctxState": "closed",
+            "currentTime": 0,
+            "events": 68,
+            "lastError": null,
+            "cacheSize": 0,
+            "timers": {
+              "tick": false,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "disposed+1.6s",
+          "t": 1797258292317,
+          "state": {
+            "started": false,
+            "running": false,
+            "muted": true,
+            "hidden": false,
+            "disposed": true,
+            "term": "guyu",
+            "ctxState": "closed",
+            "currentTime": 0,
+            "events": 68,
+            "lastError": null,
+            "cacheSize": 0,
+            "timers": {
+              "tick": false,
+              "suspend": false
+            }
+          }
+        }
+      ],
+      "errs": [],
+      "samples": [
+        {
+          "dt": "0.5",
+          "events": 2,
+          "ct": 0.63,
+          "cache": 5,
+          "tick": true,
+          "err": null
+        },
+        {
+          "dt": "1.0",
+          "events": 3,
+          "ct": 1.15,
+          "cache": 6,
+          "tick": true,
+          "err": null
+        },
+        {
+          "dt": "1.5",
+          "events": 5,
+          "ct": 1.66,
+          "cache": 8,
+          "tick": true,
+          "err": null
+        },
+        {
+          "dt": "2.0",
+          "events": 6,
+          "ct": 2.17,
+          "cache": 9,
+          "tick": true,
+          "err": null
+        },
+        {
+          "dt": "2.6",
+          "events": 8,
+          "ct": 2.68,
+          "cache": 10,
+          "tick": true,
+          "err": null
+        },
+        {
+          "dt": "3.1",
+          "events": 9,
+          "ct": 3.19,
+          "cache": 11,
+          "tick": true,
+          "err": null
+        },
+        {
+          "dt": "3.6",
+          "events": 10,
+          "ct": 3.7,
+          "cache": 11,
+          "tick": true,
+          "err": null
+        },
+        {
+          "dt": "4.1",
+          "events": 12,
+          "ct": 4.21,
+          "cache": 13,
+          "tick": true,
+          "err": null
+        },
+        {
+          "dt": "4.6",
+          "events": 13,
+          "ct": 4.73,
+          "cache": 14,
+          "tick": true,
+          "err": null
+        }
+      ],
+      "visibilityMode": "override",
+      "uncaught": [],
+      "pageErrors": []
+    },
+    "B": {
+      "checks": [
+        {
+          "name": "start() without gesture: no uncaught error / no crash",
+          "ok": true,
+          "detail": "{\"ctx\":\"running\",\"errs\":[]}"
+        },
+        {
+          "name": "real click after pending start() → ctx running & events",
+          "ok": true,
+          "detail": "{\"ctx\":\"running\",\"events\":7,\"startPromise\":\"resolved\"}"
+        },
+        {
+          "name": "pending/rejected start() promise settles cleanly",
+          "ok": true,
+          "detail": "resolved"
+        },
+        {
+          "name": "no uncaught errors after gesture",
+          "ok": true,
+          "detail": "[]"
+        }
+      ],
+      "errs": [],
+      "pageWarnings": [],
+      "snapshots": [
+        {
+          "label": "start-no-gesture+1.2s",
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 1.3306666666666667,
+            "events": 3,
+            "lastError": null,
+            "cacheSize": 6,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        },
+        {
+          "label": "after-click+1.4s",
+          "state": {
+            "started": true,
+            "running": true,
+            "muted": false,
+            "hidden": false,
+            "disposed": false,
+            "term": "daxue",
+            "ctxState": "running",
+            "currentTime": 2.7706666666666666,
+            "events": 7,
+            "lastError": null,
+            "cacheSize": 10,
+            "timers": {
+              "tick": true,
+              "suspend": false
+            }
+          }
+        }
+      ],
+      "noGestureState": {
+        "started": true,
+        "running": true,
+        "muted": false,
+        "hidden": false,
+        "disposed": false,
+        "term": "daxue",
+        "ctxState": "running",
+        "currentTime": 1.3306666666666667,
+        "events": 3,
+        "lastError": null,
+        "cacheSize": 6,
+        "timers": {
+          "tick": true,
+          "suspend": false
+        }
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "lab ready & createSoundscape exported",
+      "ok": true,
+      "detail": "24 terms"
+    },
+    {
+      "name": "setTerm/tap before start: no ctx, no events, no throw",
+      "ok": true,
+      "detail": "{\"term\":\"yushui\",\"ctx\":\"none\",\"events\":0}"
+    },
+    {
+      "name": "real click on 入山 → ctx running",
+      "ok": true,
+      "detail": "{\"ctx\":\"running\",\"running\":true,\"term\":\"yushui\"}"
+    },
+    {
+      "name": "events flowing after start",
+      "ok": true,
+      "detail": "events 2→13 in 4.6s; cache=14; tick=true"
+    },
+    {
+      "name": "context clock advancing",
+      "ok": true,
+      "detail": "currentTime 0.63→4.73"
+    },
+    {
+      "name": "setTerm qingming applied & events continue (bell + notes)",
+      "ok": true,
+      "detail": "term=qingming, events 13→19, running=true"
+    },
+    {
+      "name": "setTerm mid-fade: still running",
+      "ok": true,
+      "detail": "running=true"
+    },
+    {
+      "name": "second setTerm xiazhi applied",
+      "ok": true,
+      "detail": "term=xiazhi, events 19→27"
+    },
+    {
+      "name": "setTerm instant works",
+      "ok": true,
+      "detail": "term=daxue"
+    },
+    {
+      "name": "tap(water) spawns droplet(s)",
+      "ok": true,
+      "detail": "Δevents=4"
+    },
+    {
+      "name": "tap(tree) spawns rustle/chime",
+      "ok": true,
+      "detail": "Δevents=2"
+    },
+    {
+      "name": "tap(other) spawns tick",
+      "ok": true,
+      "detail": "Δevents=1"
+    },
+    {
+      "name": "setMuted(true) → isMuted true / state.muted true",
+      "ok": true,
+      "detail": "muted=true"
+    },
+    {
+      "name": "tap ignored while muted",
+      "ok": true,
+      "detail": "4 taps Δevents=1 (ambient control Δ=0)"
+    },
+    {
+      "name": "setMuted(false) → unmuted & events resume",
+      "ok": true,
+      "detail": "events 39→41"
+    },
+    {
+      "name": "page hidden → scheduler stops, master fades, ctx suspends (after ~0.44s)",
+      "ok": true,
+      "detail": "hidden=true, running=false, ctx=suspended, tick=false"
+    },
+    {
+      "name": "no events generated while hidden",
+      "ok": true,
+      "detail": "events 42→42 over 1.4s"
+    },
+    {
+      "name": "page visible again → resumes & events continue",
+      "ok": true,
+      "detail": "running=true, ctx=running, events 42→46"
+    },
+    {
+      "name": "stop() → started/running false, ctx suspended, tick timer cleared",
+      "ok": true,
+      "detail": "{\"started\":false,\"running\":false,\"ctx\":\"suspended\",\"tick\":false}"
+    },
+    {
+      "name": "no events after stop",
+      "ok": true,
+      "detail": "events 46→46"
+    },
+    {
+      "name": "events before stop were flowing",
+      "ok": true,
+      "detail": "events=46"
+    },
+    {
+      "name": "restart() after stop → running & events resume",
+      "ok": true,
+      "detail": "ctx=running, events 46→52"
+    },
+    {
+      "name": "rapid setTerm churn: term correct, still running, no error",
+      "ok": true,
+      "detail": "term=guyu, events=68, lastError=null"
+    },
+    {
+      "name": "dispose() → disposed true, ctx closed, timers cleared",
+      "ok": true,
+      "detail": "{\"disposed\":true,\"ctx\":\"closed\",\"timers\":{\"tick\":false,\"suspend\":false}}"
+    },
+    {
+      "name": "start() after dispose rejects with readable error (catchable, not uncaught)",
+      "ok": true,
+      "detail": "[audio] soundscape disposed"
+    },
+    {
+      "name": "tap/setTerm/setMuted/dispose after dispose are safe no-ops",
+      "ok": true,
+      "detail": "events 68→68"
+    },
+    {
+      "name": "fresh soundscape after dispose: click 入山 → running & events",
+      "ok": true,
+      "detail": "{\"ctx\":\"running\",\"events\":1}"
+    },
+    {
+      "name": "no console errors / pageerrors / unhandled rejections in phase A",
+      "ok": true,
+      "detail": "{\"uncaught\":[],\"pageErrs\":[]}"
+    },
+    {
+      "name": "start() without gesture: no uncaught error / no crash",
+      "ok": true,
+      "detail": "{\"ctx\":\"running\",\"errs\":[]}"
+    },
+    {
+      "name": "real click after pending start() → ctx running & events",
+      "ok": true,
+      "detail": "{\"ctx\":\"running\",\"events\":7,\"startPromise\":\"resolved\"}"
+    },
+    {
+      "name": "pending/rejected start() promise settles cleanly",
+      "ok": true,
+      "detail": "resolved"
+    },
+    {
+      "name": "no uncaught errors after gesture",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-14T14:24:57.340Z",
+  "fails": 0,
+  "total": 32
+}

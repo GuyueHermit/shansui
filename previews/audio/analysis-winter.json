@@ -1,0 +1,332 @@
+{
+  "file": "shansui-winter.wav",
+  "label": "winter",
+  "sampleRate": 48000,
+  "channels": 2,
+  "bits": 16,
+  "seconds": 24.6,
+  "samples": 1180800,
+  "bytes": 4723244,
+  "peak": 0.54926,
+  "peakDb": -5.2,
+  "peakL": 0.54926,
+  "peakR": 0.45996,
+  "peakTime": 8.567,
+  "rms": 0.08507,
+  "rmsDb": -21.4,
+  "rmsL": 0.0843,
+  "rmsR": 0.08583,
+  "rmsLdb": -21.48,
+  "rmsRdb": -21.33,
+  "crestDb": 16.2,
+  "clip": 0,
+  "nearClip": 0,
+  "dcL": 0.0,
+  "dcR": -1e-06,
+  "lufs": -18.58,
+  "stereo": {
+    "balanceDb": -0.16,
+    "corr": 0.438,
+    "midRms": 0.07212,
+    "sideRms": 0.04511,
+    "sideMidDb": -4.08
+  },
+  "shortTermRms": {
+    "max1sDb": -20.3,
+    "max1sAt": 2.25,
+    "min1sDb": -39.63,
+    "min1sAt": 24.0,
+    "max3sDb": -21.23
+  },
+  "quiet": {
+    "thresholdDb": -45.0,
+    "longestSeconds": 0.4,
+    "runs": [
+      [
+        0.12,
+        0.35
+      ],
+      [
+        24.32,
+        0.4
+      ]
+    ]
+  },
+  "bands": {
+    "sub <60": 1.63,
+    "low 60–150": 27.48,
+    "lowmid 150–400": 40.13,
+    "mid 400–1k": 20.15,
+    "uppermid 1k–2.5k": 6.14,
+    "presence 2.5k–6k": 2.34,
+    "air 6k–16k": 2.12
+  },
+  "bandsEnergy": [
+    1072.5162,
+    18039.3067,
+    26348.5141,
+    13229.5492,
+    4033.0818,
+    1539.2269,
+    1389.3149
+  ],
+  "spectralCentroidHz": 633.3,
+  "spectralFlatness": 0.0953,
+  "onsets": {
+    "count": 79,
+    "perSecond": 3.21
+  },
+  "terms": [
+    {
+      "id": "lidong",
+      "name": "立冬",
+      "season": "winter",
+      "t0": 0.0,
+      "t1": 4.6,
+      "rmsDb": -22.43,
+      "peakDb": -7.85,
+      "centroidHz": 437.5,
+      "flatness": 0.021,
+      "bandsPct": [
+        1.03,
+        14.24,
+        50.19,
+        27.57,
+        6.05,
+        0.73,
+        0.19
+      ],
+      "onsets": 11
+    },
+    {
+      "id": "xiaoxue",
+      "name": "小雪",
+      "season": "winter",
+      "t0": 4.6,
+      "t1": 8.0,
+      "rmsDb": -22.43,
+      "peakDb": -7.29,
+      "centroidHz": 525.3,
+      "flatness": 0.0474,
+      "bandsPct": [
+        1.3,
+        20.66,
+        45.29,
+        23.3,
+        7.1,
+        1.35,
+        1.0
+      ],
+      "onsets": 10
+    },
+    {
+      "id": "daxue",
+      "name": "大雪",
+      "season": "winter",
+      "t0": 8.0,
+      "t1": 11.4,
+      "rmsDb": -22.27,
+      "peakDb": -5.2,
+      "centroidHz": 935.4,
+      "flatness": 0.1317,
+      "bandsPct": [
+        1.3,
+        27.05,
+        38.16,
+        16.76,
+        8.33,
+        4.02,
+        4.38
+      ],
+      "onsets": 16
+    },
+    {
+      "id": "dongzhi",
+      "name": "冬至",
+      "season": "winter",
+      "t0": 11.4,
+      "t1": 14.8,
+      "rmsDb": -23.26,
+      "peakDb": -7.05,
+      "centroidHz": 495.9,
+      "flatness": 0.0645,
+      "bandsPct": [
+        2.16,
+        52.12,
+        23.79,
+        14.76,
+        3.58,
+        1.88,
+        1.7
+      ],
+      "onsets": 15
+    },
+    {
+      "id": "xiaohan",
+      "name": "小寒",
+      "season": "winter",
+      "t0": 14.8,
+      "t1": 18.2,
+      "rmsDb": -22.12,
+      "peakDb": -7.0,
+      "centroidHz": 784.9,
+      "flatness": 0.1065,
+      "bandsPct": [
+        1.76,
+        20.87,
+        47.21,
+        17.35,
+        5.44,
+        4.16,
+        3.22
+      ],
+      "onsets": 13
+    },
+    {
+      "id": "dahan",
+      "name": "大寒",
+      "season": "winter",
+      "t0": 18.2,
+      "t1": 21.6,
+      "rmsDb": -21.98,
+      "peakDb": -5.64,
+      "centroidHz": 622.8,
+      "flatness": 0.088,
+      "bandsPct": [
+        2.06,
+        35.77,
+        31.11,
+        19.8,
+        6.84,
+        2.21,
+        2.21
+      ],
+      "onsets": 14
+    }
+  ],
+  "timeline": {
+    "intro": 1.2,
+    "secondsPerTerm": 3.4,
+    "tail": 3.0,
+    "ids": [
+      "lidong",
+      "xiaoxue",
+      "daxue",
+      "dongzhi",
+      "xiaohan",
+      "dahan"
+    ]
+  },
+  "termRms": {
+    "min": -23.26,
+    "max": -21.98,
+    "mean": -22.42,
+    "spread": 1.28
+  },
+  "boundaryJumps": [
+    {
+      "t": 4.6,
+      "to": "xiaoxue",
+      "jump05": 2.37,
+      "jump10": 1.21
+    },
+    {
+      "t": 8.0,
+      "to": "daxue",
+      "jump05": 5.18,
+      "jump10": 5.45
+    },
+    {
+      "t": 11.4,
+      "to": "dongzhi",
+      "jump05": 4.38,
+      "jump10": 2.71
+    },
+    {
+      "t": 14.8,
+      "to": "xiaohan",
+      "jump05": 2.56,
+      "jump10": 1.9
+    },
+    {
+      "t": 18.2,
+      "to": "dahan",
+      "jump05": 2.13,
+      "jump10": 0.8
+    }
+  ],
+  "boundaryJumpMax": {
+    "abs05": 5.18,
+    "abs10": 5.45,
+    "at": 8.0,
+    "to": "daxue"
+  },
+  "abrupt": {
+    "thresholdDb": 3.0,
+    "max": 3.07,
+    "events": [
+      {
+        "t": 8.0,
+        "delta": 3.07
+      },
+      {
+        "t": 20.0,
+        "delta": -3.05
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "RMS in [-23,-17] dBFS",
+      "ok": true,
+      "detail": "-21.4 dBFS"
+    },
+    {
+      "name": "peak < -3 dBFS",
+      "ok": true,
+      "detail": "-5.2 dBFS @ 8.567s"
+    },
+    {
+      "name": "no clipping",
+      "ok": true,
+      "detail": "clip=0, nearClip=0"
+    },
+    {
+      "name": "|DC| < 0.002",
+      "ok": true,
+      "detail": "L +0.00000 R -0.00000"
+    },
+    {
+      "name": "boundary jump <= 6 dB",
+      "ok": true,
+      "detail": "max |Δ| 5.18 dB (0.5s) / 5.45 dB (1.0s) @ 8.0s → daxue"
+    },
+    {
+      "name": "no quiet > 8 s",
+      "ok": true,
+      "detail": "longest 0.40s"
+    },
+    {
+      "name": "short-term 1s RMS < -12 dBFS",
+      "ok": true,
+      "detail": "max 1s -20.3 dBFS @ 2.25s"
+    },
+    {
+      "name": "stereo width (corr<0.98, side/mid > -16 dB)",
+      "ok": true,
+      "detail": "corr 0.44, side/mid -4.08 dB, bal -0.16 dB"
+    },
+    {
+      "name": "term RMS spread <= 6 dB",
+      "ok": true,
+      "detail": "-23.26…-21.98 dBFS"
+    },
+    {
+      "name": "LUFS within -23…-17",
+      "ok": true,
+      "detail": "-18.58 LUFS"
+    }
+  ],
+  "allOk": true,
+  "metaUsed": true
+}

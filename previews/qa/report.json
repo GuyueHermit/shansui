@@ -1,0 +1,174 @@
+{
+  "target": "dist/index.html",
+  "at": "2026-12-14T14:36:20.308Z",
+  "passed": 33,
+  "failed": 0,
+  "results": [
+    {
+      "name": "intro visible after boot",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "enters the mountain (intro closes, UI shows)",
+      "ok": true,
+      "detail": "{\"term\":\"大雪\",\"tone\":\"dark\"}"
+    },
+    {
+      "name": "default term is today 大雪",
+      "ok": true,
+      "detail": "大雪"
+    },
+    {
+      "name": "soundscape running with audio context",
+      "ok": true,
+      "detail": "{\"ctx\":\"running\",\"events\":6,\"term\":\"daxue\"}"
+    },
+    {
+      "name": "scheduler keeps producing notes",
+      "ok": true,
+      "detail": "9 → 11"
+    },
+    {
+      "name": "sound button reflects sound-on",
+      "ok": true,
+      "detail": "{\"label\":\"听山\",\"pressed\":\"true\"}"
+    },
+    {
+      "name": "next → 冬至 (text, ring, audio, URL)",
+      "ok": true,
+      "detail": "{\"term\":\"冬至\",\"ring\":\"冬至\",\"audioTerm\":\"dongzhi\",\"idx\":21,\"url\":\"?term=dongzhi\"}"
+    },
+    {
+      "name": "ArrowLeft → back to 大雪",
+      "ok": true,
+      "detail": "{\"term\":\"大雪\",\"idx\":20}"
+    },
+    {
+      "name": "Home → 立春",
+      "ok": true,
+      "detail": "{\"term\":\"立春\",\"idx\":0}"
+    },
+    {
+      "name": "ring click → 立夏",
+      "ok": true,
+      "detail": "{\"term\":\"立夏\",\"idx\":6}"
+    },
+    {
+      "name": "sound button mutes (已静音)",
+      "ok": true,
+      "detail": "{\"label\":\"已静音\",\"muted\":true,\"pressed\":\"false\"}"
+    },
+    {
+      "name": "sound button unmutes (听山)",
+      "ok": true,
+      "detail": "{\"label\":\"听山\",\"muted\":false}"
+    },
+    {
+      "name": "play begins auto-tour (is-playing, 停步)",
+      "ok": true,
+      "detail": "{\"playing\":true,\"cls\":true,\"label\":\"停步\",\"pressed\":\"true\"}"
+    },
+    {
+      "name": "auto-tour advances after 7 s",
+      "ok": true,
+      "detail": "6 → 7 (小满)"
+    },
+    {
+      "name": "play button pauses auto-tour",
+      "ok": true,
+      "detail": "{\"playing\":false,\"label\":\"游山\"}"
+    },
+    {
+      "name": "postcard modal opens & renders 1600×1000",
+      "ok": true,
+      "detail": "{\"natural\":[1600,1000],\"ready\":true}"
+    },
+    {
+      "name": "postcard download link names the term",
+      "ok": true,
+      "detail": "山岁-小满-xiaoman.png / blob:"
+    },
+    {
+      "name": "Escape closes postcard",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about modal opens with today line + shortcut list",
+      "ok": true,
+      "detail": "{\"open\":true,\"today\":\"今日 · 大雪12.07 — 12.22 · 丙午年\",\"keys\":5}"
+    },
+    {
+      "name": "about modal closes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "今日 button returns to 大雪",
+      "ok": true,
+      "detail": "{\"term\":\"大雪\",\"idx\":20,\"away\":false}"
+    },
+    {
+      "name": "wheel scrolls to next term",
+      "ok": true,
+      "detail": "{\"idx\":21,\"term\":\"冬至\"}"
+    },
+    {
+      "name": "all 24 terms render complete content",
+      "ok": true,
+      "detail": "24/24 ok, tones: light/dark"
+    },
+    {
+      "name": "desktop 1440×900: all 24 terms fit with no clipped/overlapping blocks",
+      "ok": true,
+      "detail": "24/24 ok"
+    },
+    {
+      "name": "desktop 1366×768: all 24 terms fit with no clipped/overlapping blocks",
+      "ok": true,
+      "detail": "24/24 ok"
+    },
+    {
+      "name": "desktop 1280×720: all 24 terms fit with no clipped/overlapping blocks",
+      "ok": true,
+      "detail": "24/24 ok"
+    },
+    {
+      "name": "mobile: enters and shows 大雪",
+      "ok": true,
+      "detail": "大雪"
+    },
+    {
+      "name": "mobile: nothing spills off-screen (大雪)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: no UI block overlaps (大雪)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: no page scroll",
+      "ok": true,
+      "detail": "{\"sw\":390,\"sh\":844,\"iw\":390,\"ih\":844}"
+    },
+    {
+      "name": "mobile: all 24 terms fit with no clipped/overlapping blocks",
+      "ok": true,
+      "detail": "24/24 ok"
+    },
+    {
+      "name": "mobile: postcard panel fits viewport",
+      "ok": true,
+      "detail": "{\"x\":8,\"y\":235.921875,\"right\":382,\"bottom\":608.0625,\"iw\":390,\"ih\":844,\"natural\":[1600,1000]}"
+    },
+    {
+      "name": "no page errors / console errors / failed requests",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": []
+}

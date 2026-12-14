@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>山岁 · 同一座山，二十四次</title>
+<meta name="description" content="山岁 SHANSUI — 一件完全由代码实时生成的交互山水。同一座栖云山，二十四节气，二十四次醒来。点开即玩，零图片、零采样、零第三方运行库。">
+<meta name="author" content="GuyueHermit">
+<meta name="theme-color" content="#0b1110">
+<link rel="canonical" href="https://guyuehermit.github.io/shansui/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%23b4462f'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23f4efe4' font-family='KaiTi,STKaiti,serif'%3E%E5%B1%B1%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="山岁 SHANSUI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://guyuehermit.github.io/shansui/">
+<meta property="og:title" content="山岁 SHANSUI — 同一座山，二十四次。">
+<meta property="og:description" content="一座山，一座亭，一株老树，一叶小舟。二十四节气，二十四次醒来。一件由代码实时生成的交互山水，点开即玩；零图片、零采样、零第三方运行库。">
+<meta property="og:image" content="https://guyuehermit.github.io/shansui/og-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="山岁 SHANSUI — 雪夜中的栖云山与忘归亭">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="山岁 SHANSUI — 同一座山，二十四次。">
+<meta name="twitter:description" content="一件由代码实时生成的交互山水：二十四节气，二十四次醒来。点开即玩，零图片、零采样、零第三方运行库。">
+<meta name="twitter:image" content="https://guyuehermit.github.io/shansui/og-cover.png">
+<meta name="twitter:image:alt" content="山岁 SHANSUI — 雪夜中的栖云山与忘归亭">
+<style>
+/*__FONT_CSS__*/
+/*__APP_CSS__*/
+</style>
+</head>
+<body data-tone="dark" class="is-loading">
+<div id="app">
+  <canvas id="scene" aria-label="栖云山二十四节气山水，可点击水面与山亭"></canvas>
+  <div id="shade" aria-hidden="true"></div>
+
+  <!-- 开场 -->
+  <section id="intro" aria-label="山岁 · 开场">
+    <div class="intro-inner">
+      <div class="intro-top">
+        <div class="intro-loc">
+          <span class="seal seal-sm" aria-hidden="true"><span>栖</span><span>云</span></span>
+          <span class="intro-loc-text">栖云山 · 忘归亭</span>
+        </div>
+        <div class="intro-meta"><span>丙午 · 2026</span><i></i><span>二十四节气</span></div>
+      </div>
+
+      <div class="intro-main">
+        <div class="intro-kicker"><i class="rule"></i><span>一件由代码实时生成的交互山水</span></div>
+        <h1 class="intro-title" aria-label="山岁">
+          <span class="t-char t-char-1">山</span><span class="t-char t-char-2">岁</span>
+          <span class="intro-seal" aria-hidden="true"><span>山</span><span>岁</span></span>
+        </h1>
+        <div class="intro-sub">
+          <p class="intro-tag">同一座山，二十四次。</p>
+          <p class="intro-en">ONE MOUNTAIN, TWENTY-FOUR TIMES</p>
+          <p class="intro-desc">一座山，一座亭，一株老树，一叶小舟。二十四节气走过，山还是那座山，只是光、雪、花与琴声，换了一回。</p>
+        </div>
+      </div>
+
+      <div class="intro-bottom">
+        <div class="intro-cta-row">
+          <button id="enter-btn" class="enter-btn" type="button">
+            <span class="enter-text">入山</span>
+            <span class="enter-note">开启声音 · 约三分钟走完一年</span>
+            <svg class="icon icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </button>
+          <div class="intro-today"><span>今日</span><b id="intro-today-term">大雪</b><span id="intro-today-date">12.07 — 12.22</span></div>
+        </div>
+        <div class="intro-facts">
+          <span>零图片</span><i></i><span>零采样</span><i></i><span>零第三方库</span><i></i><span>皆在此刻生成</span>
+        </div>
+      </div>
+    </div>
+    <div class="intro-edge" aria-hidden="true">
+      <span>山水长卷</span><i></i><span>二十四帧</span>
+    </div>
+  </section>
+
+  <!-- 主界面 -->
+  <div id="ui">
+    <header class="brand">
+      <div class="brand-seal seal" aria-hidden="true"><span>栖</span><span>云</span></div>
+      <div class="brand-text">
+        <div class="brand-name">山岁</div>
+        <div class="brand-sub"><span class="brand-en">SHANSUI</span><i></i><span>栖云山 · 忘归亭</span></div>
+      </div>
+    </header>
+
+    <div class="top-meta">
+      <span id="top-ganzhi">丙午</span><i></i><span id="top-year">2026</span><i></i><span id="top-date">12.14</span>
+    </div>
+
+    <section class="term" aria-label="当前节气">
+      <div class="term-kicker">
+        <span class="term-season" id="term-season">冬 · 藏</span>
+        <i class="k-rule"></i>
+        <span class="term-ord">岁序 <b id="term-ordinal">21</b> <em>/ 24</em></span>
+      </div>
+      <h1 class="term-name" id="term-name">大雪</h1>
+      <div class="term-sub">
+        <div class="term-roman"><span id="term-pinyin">Dà Xuě</span><i>·</i><span id="term-en">Major Snow</span></div>
+        <div class="term-date-row">
+          <span class="term-date" id="term-date">12.07 — 12.22</span>
+          <button class="today-btn" id="today-btn" type="button" title="回到今日">
+            <i class="today-dot"></i><span id="today-label">今日 · 大雪</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="poem" aria-label="节气诗">
+      <div class="poem-lines" id="poem-lines"><span>终南阴岭秀</span><span>积雪浮云端</span></div>
+      <div class="poem-by" id="poem-by">唐 · 祖咏《终南望余雪》</div>
+    </aside>
+
+    <section class="pentads" aria-label="三候">
+      <div class="micro-label"><span>三候</span><i></i></div>
+      <ol id="pentads">
+        <li><span class="p-index">初候</span><span class="p-text">鹖鴠不鸣</span></li>
+        <li><span class="p-index">二候</span><span class="p-text">虎始交</span></li>
+        <li><span class="p-index">三候</span><span class="p-text">荔挺出</span></li>
+      </ol>
+    </section>
+
+    <section class="note" aria-label="山记">
+      <div class="micro-label"><span>山记</span><i></i></div>
+      <p id="note-text">晚来天欲雪。灯先亮起来，替山等一个人。</p>
+    </section>
+
+    <div class="ring-wrap" id="ring" role="slider" tabindex="0" aria-label="年轮：拖动或点击选择节气" aria-valuemin="1" aria-valuemax="24" aria-valuenow="21" aria-valuetext="大雪">
+      <div class="ring-head"><span class="ring-title">年轮</span><i></i><span class="ring-year" id="ring-year">丙午 · 2026</span></div>
+      <div class="ring-stage">
+        <svg class="ring-svg" id="ring-svg" viewBox="0 0 240 240" aria-hidden="true"></svg>
+        <div class="ring-center">
+          <div class="ring-term" id="ring-term">大雪</div>
+          <div class="ring-count" id="ring-count">21 / 24</div>
+          <button class="ring-today" id="ring-today" type="button"><i></i><span id="ring-today-label">今日 · 大雪</span></button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="dock" aria-label="游山控制">
+      <button id="prev-btn" class="dock-btn icon-only" type="button" aria-label="上一节气" title="上一节气（←）">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg>
+      </button>
+      <button id="next-btn" class="dock-btn icon-only" type="button" aria-label="下一节气" title="下一节气（→）">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg>
+      </button>
+      <span class="dock-sep" aria-hidden="true"></span>
+      <button id="play-btn" class="dock-btn play-btn" type="button" aria-pressed="false" title="游山（空格）">
+        <svg class="icon icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2l11 6.8-11 6.8z" fill="currentColor" stroke="none"/></svg>
+        <svg class="icon icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg>
+        <span id="play-label">游山</span>
+      </button>
+      <button id="save-btn" class="dock-btn" type="button" title="存帧为山岁帖（S）">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="1.2"/><circle cx="8.3" cy="9.2" r="1.25"/><path d="M4 16.6l4.8-4.3 3.7 3.3 2.7-2.1 4.8 3.8"/></svg>
+        <span>存帧</span>
+      </button>
+      <button id="sound-btn" class="dock-btn sound-btn" type="button" aria-pressed="true" title="听山（M）">
+        <svg class="icon icon-sound" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.6v4.8h3.2L12 18V6L7.2 9.6H4z"/><path class="wave wave-1" d="M15 9.2a4 4 0 010 5.6"/><path class="wave wave-2" d="M17.6 6.8a7.4 7.4 0 010 10.4"/><path class="mute-x" d="M15.2 9.5l5 5M20.2 9.5l-5 5"/></svg>
+        <span id="sound-label">听山</span>
+      </button>
+      <button id="about-btn" class="dock-btn" type="button" title="关于（?）">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.4"/><path d="M12 11v5.2"/><circle cx="12" cy="7.9" r=".9" fill="currentColor" stroke="none"/></svg>
+        <span>关于</span>
+      </button>
+    </nav>
+
+    <div class="sr-only" id="sr-status" aria-live="polite"></div>
+  </div>
+
+  <div id="hint" role="status">
+    <span class="hint-desk">拖动年轮或按 <kbd>←</kbd> <kbd>→</kbd> 换季 · 点水成涟漪，点树落花雪</span>
+    <span class="hint-mob">拖动年轮换季 · 点水成涟漪</span>
+  </div>
+
+  <!-- 山岁帖 -->
+  <div class="modal" id="postcard-modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel postcard-panel" role="dialog" aria-modal="true" aria-labelledby="postcard-title">
+      <header class="modal-head">
+        <div>
+          <div class="micro-label"><span>山岁帖</span><i></i></div>
+          <h2 id="postcard-title">把这一帧，寄给自己。</h2>
+        </div>
+        <button class="modal-close" type="button" data-close aria-label="关闭">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/></svg>
+        </button>
+      </header>
+      <div class="postcard-stage" id="postcard-stage">
+        <div class="postcard-loading" id="postcard-loading"><span>正在落款</span><i></i></div>
+        <img id="postcard-img" alt="山岁帖预览" />
+      </div>
+      <footer class="modal-foot">
+        <p class="postcard-tip">1600 × 1000 · 画中之字与山水，皆由代码现场生成；右键或长按亦可保存。</p>
+        <div class="modal-actions">
+          <button class="btn btn-ghost" type="button" data-close>继续游山</button>
+          <a class="btn btn-solid" id="postcard-download" href="#" download="山岁-大雪.png">保存山岁帖</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- 关于 -->
+  <div class="modal" id="about-modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel about-panel" role="dialog" aria-modal="true" aria-labelledby="about-title">
+      <button class="modal-close about-close" type="button" data-close aria-label="关闭">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/></svg>
+      </button>
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="micro-label"><span>关于</span><i></i></div>
+          <h2 id="about-title">一座山，<br>二十四次。</h2>
+          <p class="about-lede">山岁是一件完全由代码实时生成的交互山水：没有一张图片，没有一段采样，没有第三方运行时库。</p>
+          <p>同一座栖云山、同一座忘归亭、同一株老树、同一叶小舟，被二十四节气走了一遍。立春的梅、雨水的柳、惊蛰的雷、清明的梨、小满的月、小暑的萤、寒露的枫、大雪的灯——山还是那座山，只是光、天气与心事，换了一回。</p>
+          <blockquote class="about-quote">“同一座山，二十四次。”<span>One mountain, twenty-four times.</span></blockquote>
+        </div>
+        <div class="about-right">
+          <div class="about-block">
+            <h3>如何游山</h3>
+            <ul class="about-keys">
+              <li><span>拖动右下「年轮」，或按 <kbd>←</kbd> <kbd>→</kbd> 换季</span></li>
+              <li><span>滚轮翻过一节气；<kbd>空格</kbd> 开始 / 停下「游山」</span></li>
+              <li><span>点水面起涟漪，点老树或山亭落花雪</span></li>
+              <li><span><kbd>S</kbd> 存帧 · <kbd>M</kbd> 听山 · <kbd>T</kbd> 今日 · <kbd>?</kbd> 关于 · <kbd>Esc</kbd> 合卷</span></li>
+              <li><span>分享：在链接后加 <code>?term=daxue</code>，可直接打开某一帧</span></li>
+            </ul>
+          </div>
+          <div class="about-block">
+            <h3>制作</h3>
+            <p>DeepSeek Harness Agent Team<br><span class="about-role">lead</span> 概念 / 界面 / 交互 / 存帧<br><span class="about-role">scene-artist</span> 山水引擎<br><span class="about-role">audio-composer</span> 音景<br><span class="about-role">content-curator</span> 诗文校订</p>
+          </div>
+          <div class="about-block">
+            <h3>诗与物候</h3>
+            <p>诗：公有领域古典诗词，作者、篇名与文字经校订。三候：《月令七十二候集解》一系传统物候。山记：为本作原创。今日节气按 2026 年交节日期（北京时间）判定，日期为 2026 年。</p>
+          </div>
+          <div class="about-block about-block-row">
+            <div><h3>字体</h3><p>Ma Shan Zheng · Noto Serif SC<br><span class="about-dim">SIL Open Font License</span></p></div>
+            <div><h3>此刻</h3><p id="about-today">今日 · 大雪<br><span class="about-dim">12.07 — 12.22 · 丙午年</span></p></div>
+          </div>
+        </div>
+      </div>
+      <footer class="about-foot">
+        <span>山岁 SHANSUI</span><i></i><span>零图片 · 零采样 · 零依赖</span><i></i><span>2026 · 丙午</span>
+      </footer>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<!-- 首屏铺纸 -->
+<div id="boot" aria-hidden="true">
+  <div class="boot-inner">
+    <div class="boot-seal seal"><span>栖</span><span>云</span></div>
+    <div class="boot-text">正在铺纸研墨</div>
+    <div class="boot-line"><i></i></div>
+  </div>
+</div>
+
+<noscript><div class="noscript">山岁需要启用 JavaScript，方能在你的浏览器里把山画出来。</div></noscript>
+
+<script>
+/*__APP_JS__*/
+</script>
+</body>
+</html>

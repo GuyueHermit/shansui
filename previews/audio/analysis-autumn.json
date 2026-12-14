@@ -1,0 +1,332 @@
+{
+  "file": "shansui-autumn.wav",
+  "label": "autumn",
+  "sampleRate": 48000,
+  "channels": 2,
+  "bits": 16,
+  "seconds": 24.6,
+  "samples": 1180800,
+  "bytes": 4723244,
+  "peak": 0.4826,
+  "peakDb": -6.33,
+  "peakL": 0.4826,
+  "peakR": 0.44049,
+  "peakTime": 15.318,
+  "rms": 0.08376,
+  "rmsDb": -21.54,
+  "rmsL": 0.08382,
+  "rmsR": 0.08371,
+  "rmsLdb": -21.53,
+  "rmsRdb": -21.54,
+  "crestDb": 15.21,
+  "clip": 0,
+  "nearClip": 0,
+  "dcL": -1e-06,
+  "dcR": -1e-06,
+  "lufs": -18.5,
+  "stereo": {
+    "balanceDb": 0.01,
+    "corr": 0.429,
+    "midRms": 0.07081,
+    "sideRms": 0.04475,
+    "sideMidDb": -3.99
+  },
+  "shortTermRms": {
+    "max1sDb": -20.6,
+    "max1sAt": 19.25,
+    "min1sDb": -40.93,
+    "min1sAt": 24.0,
+    "max3sDb": -21.67
+  },
+  "quiet": {
+    "thresholdDb": -45.0,
+    "longestSeconds": 0.55,
+    "runs": [
+      [
+        0.12,
+        0.35
+      ],
+      [
+        24.18,
+        0.55
+      ]
+    ]
+  },
+  "bands": {
+    "sub <60": 0.22,
+    "low 60–150": 20.43,
+    "lowmid 150–400": 41.61,
+    "mid 400–1k": 23.07,
+    "uppermid 1k–2.5k": 10.82,
+    "presence 2.5k–6k": 3.44,
+    "air 6k–16k": 0.4
+  },
+  "bandsEnergy": [
+    142.3974,
+    12988.262,
+    26457.4616,
+    14671.3284,
+    6879.5818,
+    2187.9389,
+    256.4719
+  ],
+  "spectralCentroidHz": 584.1,
+  "spectralFlatness": 0.0642,
+  "onsets": {
+    "count": 67,
+    "perSecond": 2.72
+  },
+  "terms": [
+    {
+      "id": "liqiu",
+      "name": "立秋",
+      "season": "autumn",
+      "t0": 0.0,
+      "t1": 4.6,
+      "rmsDb": -22.8,
+      "peakDb": -7.14,
+      "centroidHz": 585.7,
+      "flatness": 0.0485,
+      "bandsPct": [
+        0.2,
+        12.79,
+        49.47,
+        23.77,
+        10.18,
+        3.27,
+        0.32
+      ],
+      "onsets": 10
+    },
+    {
+      "id": "chushu",
+      "name": "处暑",
+      "season": "autumn",
+      "t0": 4.6,
+      "t1": 8.0,
+      "rmsDb": -22.73,
+      "peakDb": -7.47,
+      "centroidHz": 631.1,
+      "flatness": 0.0755,
+      "bandsPct": [
+        0.14,
+        29.84,
+        28.15,
+        26.14,
+        10.53,
+        4.7,
+        0.49
+      ],
+      "onsets": 12
+    },
+    {
+      "id": "bailu",
+      "name": "白露",
+      "season": "autumn",
+      "t0": 8.0,
+      "t1": 11.4,
+      "rmsDb": -22.5,
+      "peakDb": -7.12,
+      "centroidHz": 612.5,
+      "flatness": 0.0429,
+      "bandsPct": [
+        0.21,
+        13.95,
+        41.65,
+        30.31,
+        11.26,
+        2.31,
+        0.31
+      ],
+      "onsets": 12
+    },
+    {
+      "id": "qiufen",
+      "name": "秋分",
+      "season": "autumn",
+      "t0": 11.4,
+      "t1": 14.8,
+      "rmsDb": -22.59,
+      "peakDb": -6.83,
+      "centroidHz": 740.4,
+      "flatness": 0.0596,
+      "bandsPct": [
+        0.17,
+        17.11,
+        35.53,
+        25.67,
+        16.06,
+        4.71,
+        0.76
+      ],
+      "onsets": 10
+    },
+    {
+      "id": "hanlu",
+      "name": "寒露",
+      "season": "autumn",
+      "t0": 14.8,
+      "t1": 18.2,
+      "rmsDb": -22.04,
+      "peakDb": -6.33,
+      "centroidHz": 422.5,
+      "flatness": 0.0253,
+      "bandsPct": [
+        0.4,
+        16.24,
+        62.92,
+        11.25,
+        6.05,
+        2.99,
+        0.15
+      ],
+      "onsets": 10
+    },
+    {
+      "id": "shuangjiang",
+      "name": "霜降",
+      "season": "autumn",
+      "t0": 18.2,
+      "t1": 21.6,
+      "rmsDb": -22.43,
+      "peakDb": -6.64,
+      "centroidHz": 527.3,
+      "flatness": 0.0407,
+      "bandsPct": [
+        0.23,
+        33.23,
+        28.71,
+        23.8,
+        10.76,
+        2.82,
+        0.44
+      ],
+      "onsets": 12
+    }
+  ],
+  "timeline": {
+    "intro": 1.2,
+    "secondsPerTerm": 3.4,
+    "tail": 3.0,
+    "ids": [
+      "liqiu",
+      "chushu",
+      "bailu",
+      "qiufen",
+      "hanlu",
+      "shuangjiang"
+    ]
+  },
+  "termRms": {
+    "min": -22.8,
+    "max": -22.04,
+    "mean": -22.52,
+    "spread": 0.76
+  },
+  "boundaryJumps": [
+    {
+      "t": 4.6,
+      "to": "chushu",
+      "jump05": -0.93,
+      "jump10": 0.56
+    },
+    {
+      "t": 8.0,
+      "to": "bailu",
+      "jump05": 0.34,
+      "jump10": 2.08
+    },
+    {
+      "t": 11.4,
+      "to": "qiufen",
+      "jump05": -1.34,
+      "jump10": -0.37
+    },
+    {
+      "t": 14.8,
+      "to": "hanlu",
+      "jump05": 0.66,
+      "jump10": 2.99
+    },
+    {
+      "t": 18.2,
+      "to": "shuangjiang",
+      "jump05": 1.35,
+      "jump10": 0.61
+    }
+  ],
+  "boundaryJumpMax": {
+    "abs05": 1.35,
+    "abs10": 2.99,
+    "at": 18.2,
+    "to": "shuangjiang"
+  },
+  "abrupt": {
+    "thresholdDb": 3.0,
+    "max": 3.95,
+    "events": [
+      {
+        "t": 14.25,
+        "delta": 3.95
+      },
+      {
+        "t": 22.5,
+        "delta": -3.42
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "RMS in [-23,-17] dBFS",
+      "ok": true,
+      "detail": "-21.54 dBFS"
+    },
+    {
+      "name": "peak < -3 dBFS",
+      "ok": true,
+      "detail": "-6.33 dBFS @ 15.318s"
+    },
+    {
+      "name": "no clipping",
+      "ok": true,
+      "detail": "clip=0, nearClip=0"
+    },
+    {
+      "name": "|DC| < 0.002",
+      "ok": true,
+      "detail": "L -0.00000 R -0.00000"
+    },
+    {
+      "name": "boundary jump <= 6 dB",
+      "ok": true,
+      "detail": "max |Δ| 1.35 dB (0.5s) / 2.99 dB (1.0s) @ 18.2s → shuangjiang"
+    },
+    {
+      "name": "no quiet > 8 s",
+      "ok": true,
+      "detail": "longest 0.55s"
+    },
+    {
+      "name": "short-term 1s RMS < -12 dBFS",
+      "ok": true,
+      "detail": "max 1s -20.6 dBFS @ 19.25s"
+    },
+    {
+      "name": "stereo width (corr<0.98, side/mid > -16 dB)",
+      "ok": true,
+      "detail": "corr 0.43, side/mid -3.99 dB, bal 0.01 dB"
+    },
+    {
+      "name": "term RMS spread <= 6 dB",
+      "ok": true,
+      "detail": "-22.8…-22.04 dBFS"
+    },
+    {
+      "name": "LUFS within -23…-17",
+      "ok": true,
+      "detail": "-18.5 LUFS"
+    }
+  ],
+  "allOk": true,
+  "metaUsed": true
+}

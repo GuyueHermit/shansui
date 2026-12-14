@@ -1,0 +1,21 @@
+{
+  "target": "dist/index.html?term=daxue",
+  "SPT": 3.2,
+  "INTRO": 4.6,
+  "TAIL": 3.2,
+  "TIMING": {
+    "enter": 4.1,
+    "firstSwitch": 4.6,
+    "spt": 3.2,
+    "end": 81.55000000000001,
+    "done": 84.50000000000001
+  },
+  "flashFrame": 22,
+  "flashT": 0.88,
+  "OFFSET": 1.28,
+  "audioDur": 84.60002083333333,
+  "outDur": 83.42000000000002,
+  "errors": [],
+  "rawPath": null,
+  "mp4": "previews/film/shansui-film.mp4"
+}

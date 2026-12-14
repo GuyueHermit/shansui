@@ -1,0 +1,332 @@
+{
+  "file": "shansui-spring.wav",
+  "label": "spring",
+  "sampleRate": 48000,
+  "channels": 2,
+  "bits": 16,
+  "seconds": 24.6,
+  "samples": 1180800,
+  "bytes": 4723244,
+  "peak": 0.53015,
+  "peakDb": -5.51,
+  "peakL": 0.53015,
+  "peakR": 0.50464,
+  "peakTime": 13.558,
+  "rms": 0.0866,
+  "rmsDb": -21.25,
+  "rmsL": 0.08956,
+  "rmsR": 0.08353,
+  "rmsLdb": -20.96,
+  "rmsRdb": -21.56,
+  "crestDb": 15.74,
+  "clip": 0,
+  "nearClip": 0,
+  "dcL": 0.0,
+  "dcR": -2e-06,
+  "lufs": -18.27,
+  "stereo": {
+    "balanceDb": 0.6,
+    "corr": 0.383,
+    "midRms": 0.072,
+    "sideRms": 0.04812,
+    "sideMidDb": -3.5
+  },
+  "shortTermRms": {
+    "max1sDb": -19.49,
+    "max1sAt": 9.0,
+    "min1sDb": -39.87,
+    "min1sAt": 24.0,
+    "max3sDb": -20.98
+  },
+  "quiet": {
+    "thresholdDb": -45.0,
+    "longestSeconds": 0.55,
+    "runs": [
+      [
+        0.12,
+        0.4
+      ],
+      [
+        24.18,
+        0.55
+      ]
+    ]
+  },
+  "bands": {
+    "sub <60": 4.48,
+    "low 60–150": 23.69,
+    "lowmid 150–400": 30.97,
+    "mid 400–1k": 26.11,
+    "uppermid 1k–2.5k": 8.84,
+    "presence 2.5k–6k": 4.47,
+    "air 6k–16k": 1.44
+  },
+  "bandsEnergy": [
+    2933.9597,
+    15497.6074,
+    20262.172,
+    17079.3319,
+    5782.588,
+    2924.633,
+    940.2633
+  ],
+  "spectralCentroidHz": 699.7,
+  "spectralFlatness": 0.1308,
+  "onsets": {
+    "count": 69,
+    "perSecond": 2.8
+  },
+  "terms": [
+    {
+      "id": "lichun",
+      "name": "立春",
+      "season": "spring",
+      "t0": 0.0,
+      "t1": 4.6,
+      "rmsDb": -24.12,
+      "peakDb": -7.87,
+      "centroidHz": 550.6,
+      "flatness": 0.0381,
+      "bandsPct": [
+        0.13,
+        36.83,
+        23.73,
+        27.11,
+        8.2,
+        3.66,
+        0.34
+      ],
+      "onsets": 13
+    },
+    {
+      "id": "yushui",
+      "name": "雨水",
+      "season": "spring",
+      "t0": 4.6,
+      "t1": 8.0,
+      "rmsDb": -22.88,
+      "peakDb": -7.15,
+      "centroidHz": 905.6,
+      "flatness": 0.1684,
+      "bandsPct": [
+        0.09,
+        38.46,
+        14.72,
+        25.09,
+        12.63,
+        6.24,
+        2.76
+      ],
+      "onsets": 11
+    },
+    {
+      "id": "jingzhe",
+      "name": "惊蛰",
+      "season": "spring",
+      "t0": 8.0,
+      "t1": 11.4,
+      "rmsDb": -21.25,
+      "peakDb": -5.94,
+      "centroidHz": 514.9,
+      "flatness": 0.0855,
+      "bandsPct": [
+        21.86,
+        18.65,
+        28.61,
+        21.06,
+        5.78,
+        3.09,
+        0.95
+      ],
+      "onsets": 12
+    },
+    {
+      "id": "chunfen",
+      "name": "春分",
+      "season": "spring",
+      "t0": 11.4,
+      "t1": 14.8,
+      "rmsDb": -21.98,
+      "peakDb": -5.51,
+      "centroidHz": 722.7,
+      "flatness": 0.0473,
+      "bandsPct": [
+        0.57,
+        12.54,
+        33.81,
+        37.5,
+        10.73,
+        4.18,
+        0.66
+      ],
+      "onsets": 8
+    },
+    {
+      "id": "qingming",
+      "name": "清明",
+      "season": "spring",
+      "t0": 14.8,
+      "t1": 18.2,
+      "rmsDb": -22.15,
+      "peakDb": -7.03,
+      "centroidHz": 737.9,
+      "flatness": 0.1337,
+      "bandsPct": [
+        0.25,
+        27.62,
+        30.91,
+        25.08,
+        9.58,
+        4.84,
+        1.72
+      ],
+      "onsets": 11
+    },
+    {
+      "id": "guyu",
+      "name": "谷雨",
+      "season": "spring",
+      "t0": 18.2,
+      "t1": 21.6,
+      "rmsDb": -21.89,
+      "peakDb": -6.73,
+      "centroidHz": 764.4,
+      "flatness": 0.1359,
+      "bandsPct": [
+        0.12,
+        16.78,
+        45.15,
+        23.62,
+        7.43,
+        4.95,
+        1.95
+      ],
+      "onsets": 13
+    }
+  ],
+  "timeline": {
+    "intro": 1.2,
+    "secondsPerTerm": 3.4,
+    "tail": 3.0,
+    "ids": [
+      "lichun",
+      "yushui",
+      "jingzhe",
+      "chunfen",
+      "qingming",
+      "guyu"
+    ]
+  },
+  "termRms": {
+    "min": -24.12,
+    "max": -21.25,
+    "mean": -22.38,
+    "spread": 2.87
+  },
+  "boundaryJumps": [
+    {
+      "t": 4.6,
+      "to": "yushui",
+      "jump05": 2.57,
+      "jump10": 2.64
+    },
+    {
+      "t": 8.0,
+      "to": "jingzhe",
+      "jump05": 4.25,
+      "jump10": 4.02
+    },
+    {
+      "t": 11.4,
+      "to": "chunfen",
+      "jump05": 0.2,
+      "jump10": 0.11
+    },
+    {
+      "t": 14.8,
+      "to": "qingming",
+      "jump05": 3.65,
+      "jump10": 2.65
+    },
+    {
+      "t": 18.2,
+      "to": "guyu",
+      "jump05": 3.4,
+      "jump10": 2.42
+    }
+  ],
+  "boundaryJumpMax": {
+    "abs05": 4.25,
+    "abs10": 4.02,
+    "at": 8.0,
+    "to": "jingzhe"
+  },
+  "abrupt": {
+    "thresholdDb": 3.0,
+    "max": 4.35,
+    "events": [
+      {
+        "t": 13.25,
+        "delta": 4.35
+      },
+      {
+        "t": 9.75,
+        "delta": -3.67
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "RMS in [-23,-17] dBFS",
+      "ok": true,
+      "detail": "-21.25 dBFS"
+    },
+    {
+      "name": "peak < -3 dBFS",
+      "ok": true,
+      "detail": "-5.51 dBFS @ 13.558s"
+    },
+    {
+      "name": "no clipping",
+      "ok": true,
+      "detail": "clip=0, nearClip=0"
+    },
+    {
+      "name": "|DC| < 0.002",
+      "ok": true,
+      "detail": "L +0.00000 R -0.00000"
+    },
+    {
+      "name": "boundary jump <= 6 dB",
+      "ok": true,
+      "detail": "max |Δ| 4.25 dB (0.5s) / 4.02 dB (1.0s) @ 8.0s → jingzhe"
+    },
+    {
+      "name": "no quiet > 8 s",
+      "ok": true,
+      "detail": "longest 0.55s"
+    },
+    {
+      "name": "short-term 1s RMS < -12 dBFS",
+      "ok": true,
+      "detail": "max 1s -19.49 dBFS @ 9.0s"
+    },
+    {
+      "name": "stereo width (corr<0.98, side/mid > -16 dB)",
+      "ok": true,
+      "detail": "corr 0.38, side/mid -3.5 dB, bal 0.6 dB"
+    },
+    {
+      "name": "term RMS spread <= 6 dB",
+      "ok": true,
+      "detail": "-24.12…-21.25 dBFS"
+    },
+    {
+      "name": "LUFS within -23…-17",
+      "ok": true,
+      "detail": "-18.27 LUFS"
+    }
+  ],
+  "allOk": true,
+  "metaUsed": true
+}

@@ -1,0 +1,102 @@
+{
+  "term": "chunfen",
+  "checks": [
+    {
+      "name": "live fps @1440x900",
+      "ok": true,
+      "detail": "142.8 fps (avg 7ms, p95 7.3ms, 370 frames, canvas 1440x900)"
+    },
+    {
+      "name": "tap water -> water",
+      "ok": true,
+      "detail": "water"
+    },
+    {
+      "name": "tap tree/pavilion -> tree",
+      "ok": true,
+      "detail": "tree"
+    },
+    {
+      "name": "tap sky/land -> other",
+      "ok": true,
+      "detail": "other"
+    },
+    {
+      "name": "live: no console errors",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "name": "live fps dashu",
+      "ok": true,
+      "detail": "141.3 fps (avg 7.08ms, p95 7.5ms, canvas 1440x900)"
+    },
+    {
+      "name": "live fps daxue",
+      "ok": true,
+      "detail": "142.2 fps (avg 7.03ms, p95 7.4ms, canvas 1440x900)"
+    },
+    {
+      "name": "live fps xiaoshu",
+      "ok": true,
+      "detail": "142.2 fps (avg 7.03ms, p95 7.5ms, canvas 1440x900)"
+    },
+    {
+      "name": "live fps daxue @DPR2",
+      "ok": true,
+      "detail": "141.3 fps (avg 7.08ms, p95 7.8ms, canvas 2880x1800)"
+    },
+    {
+      "name": "reducedMotion renders (daxue)",
+      "ok": true,
+      "detail": "ready 28ms"
+    },
+    {
+      "name": "reducedMotion: no console errors",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "name": "DPR2 canvas backing store",
+      "ok": true,
+      "detail": "canvas 2880x1800, first frame 58ms"
+    },
+    {
+      "name": "DPR2: no console errors",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "name": "portrait 390x844@2",
+      "ok": true,
+      "detail": "canvas 780x1688, first frame 44ms"
+    },
+    {
+      "name": "portrait: no console errors",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "name": "deterministic capture (daxue, 2 runs)",
+      "ok": true,
+      "detail": "191dc731b2dc46f6 vs 191dc731b2dc46f6"
+    },
+    {
+      "name": "renderStill 1600x1000 (daxue)",
+      "ok": true,
+      "detail": "31ms, saved previews\\scene\\all\\still-daxue-1600x1000.png"
+    },
+    {
+      "name": "still: no console errors",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "name": "getSceneMeta: 24 valid entries",
+      "ok": true,
+      "detail": "16 light / 8 dark; light=lichun,yushui,chunfen,qingming,guyu,lixia,mangzhong,xiazhi,liqiu,chushu,qiufen,hanlu,shuangjiang,xiaoxue,xiaohan,dahan; dark=jingzhe,xiaoman,xiaoshu,dashu,bailu,lidong,daxue,dongzhi"
+    }
+  ],
+  "pass": 19,
+  "total": 19
+}

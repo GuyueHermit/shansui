@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>SHANSUI · scene dev harness</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b0d10; overflow: hidden; }
+  #stage { position: fixed; inset: 0; }
+  #stage canvas { display: block; width: 100vw; height: 100vh; }
+  body.sheet { overflow: auto; background: #101216; }
+  body.sheet #stage {
+    position: static; display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 0; padding: 0; width: 100vw;
+  }
+  body.sheet .cell { position: relative; background: #0b0d10; }
+  body.sheet #stage canvas { width: 100%; height: auto; aspect-ratio: 16 / 10; display: block; }
+  body.sheet #stage { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  body.sheet .cell b {
+    position: absolute; left: 8px; bottom: 6px; font: 600 11px/1 ui-monospace, Menlo, monospace;
+    color: rgba(255,255,255,0.9); background: rgba(0,0,0,0.45); padding: 3px 6px; border-radius: 3px;
+    letter-spacing: 0.06em;
+  }
+  #err {
+    position: fixed; left: 0; right: 0; top: 0; z-index: 99; display: none;
+    background: #a11; color: #fff; font: 12px/1.4 ui-monospace, monospace; padding: 8px 12px; white-space: pre-wrap;
+  }
+  #hint {
+    position: fixed; right: 10px; bottom: 8px; z-index: 50; font: 11px/1.4 ui-monospace, monospace;
+    color: rgba(255,255,255,0.55); background: rgba(0,0,0,0.35); padding: 4px 7px; border-radius: 4px;
+    pointer-events: none;
+  }
+  body.sheet #hint { display: none; }
+</style>
+</head>
+<body>
+<div id="err"></div>
+<div id="stage"></div>
+<div id="hint"></div>
+<script src="./dev.bundle.js"></script>
+</body>
+</html>

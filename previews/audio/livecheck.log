@@ -1,0 +1,34 @@
+SHANSUI live audio self-check · 2026-12-14T14:24:19.463Z
+[PASS] lab ready & createSoundscape exported — 24 terms
+[PASS] setTerm/tap before start: no ctx, no events, no throw — {"term":"yushui","ctx":"none","events":0}
+[PASS] real click on 入山 → ctx running — {"ctx":"running","running":true,"term":"yushui"}
+[PASS] events flowing after start — events 2→13 in 4.6s; cache=14; tick=true
+[PASS] context clock advancing — currentTime 0.63→4.73
+[PASS] setTerm qingming applied & events continue (bell + notes) — term=qingming, events 13→19, running=true
+[PASS] setTerm mid-fade: still running — running=true
+[PASS] second setTerm xiazhi applied — term=xiazhi, events 19→27
+[PASS] setTerm instant works — term=daxue
+[PASS] tap(water) spawns droplet(s) — Δevents=4
+[PASS] tap(tree) spawns rustle/chime — Δevents=2
+[PASS] tap(other) spawns tick — Δevents=1
+[PASS] setMuted(true) → isMuted true / state.muted true — muted=true
+[PASS] tap ignored while muted — 4 taps Δevents=1 (ambient control Δ=0)
+[PASS] setMuted(false) → unmuted & events resume — events 39→41
+[PASS] page hidden → scheduler stops, master fades, ctx suspends (after ~0.44s) — hidden=true, running=false, ctx=suspended, tick=false
+[PASS] no events generated while hidden — events 42→42 over 1.4s
+[PASS] page visible again → resumes & events continue — running=true, ctx=running, events 42→46
+[PASS] stop() → started/running false, ctx suspended, tick timer cleared — {"started":false,"running":false,"ctx":"suspended","tick":false}
+[PASS] no events after stop — events 46→46
+[PASS] events before stop were flowing — events=46
+[PASS] restart() after stop → running & events resume — ctx=running, events 46→52
+[PASS] rapid setTerm churn: term correct, still running, no error — term=guyu, events=68, lastError=null
+[PASS] dispose() → disposed true, ctx closed, timers cleared — {"disposed":true,"ctx":"closed","timers":{"tick":false,"suspend":false}}
+[PASS] start() after dispose rejects with readable error (catchable, not uncaught) — [audio] soundscape disposed
+[PASS] tap/setTerm/setMuted/dispose after dispose are safe no-ops — events 68→68
+[PASS] fresh soundscape after dispose: click 入山 → running & events — {"ctx":"running","events":1}
+[PASS] no console errors / pageerrors / unhandled rejections in phase A — {"uncaught":[],"pageErrs":[]}
+[PASS] start() without gesture: no uncaught error / no crash — {"ctx":"running","errs":[]}
+[PASS] real click after pending start() → ctx running & events — {"ctx":"running","events":7,"startPromise":"resolved"}
+[PASS] pending/rejected start() promise settles cleanly — resolved
+[PASS] no uncaught errors after gesture — []
+TOTAL 32 · FAIL 0

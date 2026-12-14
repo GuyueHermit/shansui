@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>山岁 · 音景实验台 / SHANSUI Audio Lab</title>
+<style>
+  :root { color-scheme: dark; }
+  html, body { margin: 0; min-height: 100%; background: #141917; color: #e8e2d4; font-family: "Noto Serif SC", Georgia, "Songti SC", serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 34px 28px 60px; }
+  h1 { font-size: 26px; letter-spacing: 0.16em; font-weight: 500; margin: 0 0 4px; }
+  .sub { color: #9aa39d; font-size: 13px; letter-spacing: 0.06em; margin-bottom: 26px; }
+  h2 { font-size: 14px; letter-spacing: 0.12em; color: #c9a25e; font-weight: 500; margin: 28px 0 10px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+  button, select { background: #1e2624; color: #e8e2d4; border: 1px solid #3a4642; border-radius: 4px; padding: 8px 13px; font: inherit; font-size: 13px; cursor: pointer; letter-spacing: 0.04em; }
+  button:hover { border-color: #c9a25e; color: #f3eee2; }
+  button.primary { background: #b23a2a; border-color: #b23a2a; }
+  button.primary:hover { background: #c54533; color: #fff; }
+  #status { color: #c9a25e; font-size: 13px; margin: 8px 0 0; min-height: 20px; }
+  #log { margin-top: 18px; background: #0e1211; border: 1px solid #26302d; border-radius: 6px; padding: 12px 14px; font: 12px/1.7 ui-monospace, Consolas, monospace; color: #a7b3ad; height: 210px; overflow: auto; white-space: pre-wrap; }
+  .note { font-size: 12.5px; line-height: 1.9; color: #9aa39d; }
+  .note b { color: #e8e2d4; font-weight: 500; }
+  #downloads a { display: inline-block; margin: 4px 8px 4px 0; color: #c9a25e; font-size: 12px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>山岁 · 音景实验台</h1>
+  <div class="sub">SHANSUI / procedural soundscape lab — 零采样 · 全部 Web Audio 实时合成 · 24 节气</div>
+
+  <div class="grid">
+    <section>
+      <h2>实时听山 · LIVE</h2>
+      <div class="row">
+        <button id="btn-live-start" class="primary">入山 · 开始听山</button>
+        <button id="btn-live-stop">停</button>
+        <button id="btn-mute">静音 / 恢复</button>
+        <button id="btn-live-dispose">销毁</button>
+      </div>
+      <div class="row">
+        <select id="term"></select>
+        <button id="btn-live-term">换候（2.4s 交叉淡化 + 轻钟）</button>
+        <button id="btn-live-instant">换候（instant）</button>
+      </div>
+      <div class="row">
+        <button id="btn-tap-water">点水 · tap('water')</button>
+        <button id="btn-tap-tree">点树 · tap('tree')</button>
+        <button id="btn-tap-other">其他 · tap('other')</button>
+      </div>
+      <p class="note"><b>提示：</b>先点「入山」建立 AudioContext（浏览器要求用户手势）；再换候、点水、点树听反馈。真实交互由 <code>src/main.js</code> 以同一套 API 调用。</p>
+    </section>
+    <section>
+      <h2>离线渲染 · OFFLINE</h2>
+      <div class="row">
+        <button id="btn-render-demo">渲染 24 候游山（约 57s）</button>
+      </div>
+      <div id="downloads"></div>
+      <p class="note">离线渲染用 <code>OfflineAudioContext</code> 走与实时完全相同的合成 / 混音 / 事件逻辑；成品在 <code>previews/audio/*.wav</code>，批量生成见 <code>tools/audio-render.mjs</code>。分析图见 <code>previews/audio/analysis.png</code>。</p>
+      <p id="status">就绪</p>
+      <div id="log"></div>
+    </section>
+  </div>
+</main>
+<script src="./lab.js"></script>
+</body>
+</html>

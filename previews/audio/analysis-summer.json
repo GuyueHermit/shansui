@@ -1,0 +1,348 @@
+{
+  "file": "shansui-summer.wav",
+  "label": "summer",
+  "sampleRate": 48000,
+  "channels": 2,
+  "bits": 16,
+  "seconds": 24.6,
+  "samples": 1180800,
+  "bytes": 4723244,
+  "peak": 0.6015,
+  "peakDb": -4.42,
+  "peakL": 0.53665,
+  "peakR": 0.6015,
+  "peakTime": 19.465,
+  "rms": 0.08657,
+  "rmsDb": -21.25,
+  "rmsL": 0.08752,
+  "rmsR": 0.0856,
+  "rmsLdb": -21.16,
+  "rmsRdb": -21.35,
+  "crestDb": 16.84,
+  "clip": 0,
+  "nearClip": 0,
+  "dcL": 1e-06,
+  "dcR": -5e-06,
+  "lufs": -18.28,
+  "stereo": {
+    "balanceDb": 0.19,
+    "corr": 0.348,
+    "midRms": 0.07106,
+    "sideRms": 0.04944,
+    "sideMidDb": -3.15
+  },
+  "shortTermRms": {
+    "max1sDb": -19.67,
+    "max1sAt": 19.0,
+    "min1sDb": -38.46,
+    "min1sAt": 24.0,
+    "max3sDb": -20.04
+  },
+  "quiet": {
+    "thresholdDb": -45.0,
+    "longestSeconds": 0.4,
+    "runs": [
+      [
+        0.12,
+        0.35
+      ],
+      [
+        24.32,
+        0.4
+      ]
+    ]
+  },
+  "bands": {
+    "sub <60": 4.94,
+    "low 60–150": 19.38,
+    "lowmid 150–400": 33.04,
+    "mid 400–1k": 25.21,
+    "uppermid 1k–2.5k": 10.31,
+    "presence 2.5k–6k": 5.48,
+    "air 6k–16k": 1.64
+  },
+  "bandsEnergy": [
+    3137.6803,
+    12316.9139,
+    21004.2349,
+    16027.7487,
+    6555.1034,
+    3483.119,
+    1045.5496
+  ],
+  "spectralCentroidHz": 773.6,
+  "spectralFlatness": 0.14,
+  "onsets": {
+    "count": 75,
+    "perSecond": 3.05
+  },
+  "terms": [
+    {
+      "id": "lixia",
+      "name": "立夏",
+      "season": "summer",
+      "t0": 0.0,
+      "t1": 4.6,
+      "rmsDb": -23.27,
+      "peakDb": -6.12,
+      "centroidHz": 727.4,
+      "flatness": 0.066,
+      "bandsPct": [
+        0.16,
+        18.59,
+        30.62,
+        34.85,
+        10.32,
+        4.92,
+        0.54
+      ],
+      "onsets": 14
+    },
+    {
+      "id": "xiaoman",
+      "name": "小满",
+      "season": "summer",
+      "t0": 4.6,
+      "t1": 8.0,
+      "rmsDb": -23.18,
+      "peakDb": -7.38,
+      "centroidHz": 621.7,
+      "flatness": 0.072,
+      "bandsPct": [
+        0.06,
+        16.66,
+        41.59,
+        26.89,
+        10.64,
+        3.44,
+        0.72
+      ],
+      "onsets": 9
+    },
+    {
+      "id": "mangzhong",
+      "name": "芒种",
+      "season": "summer",
+      "t0": 8.0,
+      "t1": 11.4,
+      "rmsDb": -22.72,
+      "peakDb": -6.43,
+      "centroidHz": 848.0,
+      "flatness": 0.1422,
+      "bandsPct": [
+        0.15,
+        27.11,
+        30.2,
+        20.73,
+        12.99,
+        6.96,
+        1.85
+      ],
+      "onsets": 13
+    },
+    {
+      "id": "xiazhi",
+      "name": "夏至",
+      "season": "summer",
+      "t0": 11.4,
+      "t1": 14.8,
+      "rmsDb": -23.27,
+      "peakDb": -7.67,
+      "centroidHz": 858.7,
+      "flatness": 0.0857,
+      "bandsPct": [
+        0.1,
+        15.5,
+        40.47,
+        22.61,
+        12.71,
+        6.55,
+        2.06
+      ],
+      "onsets": 9
+    },
+    {
+      "id": "xiaoshu",
+      "name": "小暑",
+      "season": "summer",
+      "t0": 14.8,
+      "t1": 18.2,
+      "rmsDb": -23.15,
+      "peakDb": -5.41,
+      "centroidHz": 809.1,
+      "flatness": 0.0842,
+      "bandsPct": [
+        0.32,
+        14.84,
+        37.27,
+        29.64,
+        10.62,
+        5.72,
+        1.59
+      ],
+      "onsets": 8
+    },
+    {
+      "id": "dashu",
+      "name": "大暑",
+      "season": "summer",
+      "t0": 18.2,
+      "t1": 21.6,
+      "rmsDb": -20.28,
+      "peakDb": -4.42,
+      "centroidHz": 724.2,
+      "flatness": 0.1714,
+      "bandsPct": [
+        18.96,
+        20.72,
+        25.71,
+        20.31,
+        7.11,
+        5.07,
+        2.12
+      ],
+      "onsets": 20
+    }
+  ],
+  "timeline": {
+    "intro": 1.2,
+    "secondsPerTerm": 3.4,
+    "tail": 3.0,
+    "ids": [
+      "lixia",
+      "xiaoman",
+      "mangzhong",
+      "xiazhi",
+      "xiaoshu",
+      "dashu"
+    ]
+  },
+  "termRms": {
+    "min": -23.27,
+    "max": -20.28,
+    "mean": -22.64,
+    "spread": 2.99
+  },
+  "boundaryJumps": [
+    {
+      "t": 4.6,
+      "to": "xiaoman",
+      "jump05": 1.1,
+      "jump10": 1.73
+    },
+    {
+      "t": 8.0,
+      "to": "mangzhong",
+      "jump05": 0.48,
+      "jump10": 1.96
+    },
+    {
+      "t": 11.4,
+      "to": "xiazhi",
+      "jump05": 0.55,
+      "jump10": 1.64
+    },
+    {
+      "t": 14.8,
+      "to": "xiaoshu",
+      "jump05": -0.2,
+      "jump10": 1.55
+    },
+    {
+      "t": 18.2,
+      "to": "dashu",
+      "jump05": -0.69,
+      "jump10": 2.26
+    }
+  ],
+  "boundaryJumpMax": {
+    "abs05": 1.1,
+    "abs10": 2.26,
+    "at": 4.6,
+    "to": "xiaoman"
+  },
+  "abrupt": {
+    "thresholdDb": 3.0,
+    "max": 3.96,
+    "events": [
+      {
+        "t": 9.5,
+        "delta": 3.96
+      },
+      {
+        "t": 10.0,
+        "delta": -3.53
+      },
+      {
+        "t": 10.75,
+        "delta": 3.43
+      },
+      {
+        "t": 17.75,
+        "delta": 3.31
+      },
+      {
+        "t": 15.25,
+        "delta": 3.24
+      },
+      {
+        "t": 10.25,
+        "delta": -3.1
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "RMS in [-23,-17] dBFS",
+      "ok": true,
+      "detail": "-21.25 dBFS"
+    },
+    {
+      "name": "peak < -3 dBFS",
+      "ok": true,
+      "detail": "-4.42 dBFS @ 19.465s"
+    },
+    {
+      "name": "no clipping",
+      "ok": true,
+      "detail": "clip=0, nearClip=0"
+    },
+    {
+      "name": "|DC| < 0.002",
+      "ok": true,
+      "detail": "L +0.00000 R -0.00001"
+    },
+    {
+      "name": "boundary jump <= 6 dB",
+      "ok": true,
+      "detail": "max |Δ| 1.1 dB (0.5s) / 2.26 dB (1.0s) @ 4.6s → xiaoman"
+    },
+    {
+      "name": "no quiet > 8 s",
+      "ok": true,
+      "detail": "longest 0.40s"
+    },
+    {
+      "name": "short-term 1s RMS < -12 dBFS",
+      "ok": true,
+      "detail": "max 1s -19.67 dBFS @ 19.0s"
+    },
+    {
+      "name": "stereo width (corr<0.98, side/mid > -16 dB)",
+      "ok": true,
+      "detail": "corr 0.35, side/mid -3.15 dB, bal 0.19 dB"
+    },
+    {
+      "name": "term RMS spread <= 6 dB",
+      "ok": true,
+      "detail": "-23.27…-20.28 dBFS"
+    },
+    {
+      "name": "LUFS within -23…-17",
+      "ok": true,
+      "detail": "-18.28 LUFS"
+    }
+  ],
+  "allOk": true,
+  "metaUsed": true
+}

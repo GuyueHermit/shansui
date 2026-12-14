@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+tools/__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# heavy, regenerable artifacts (stay local; rebuild with the repo's tools)
+previews/scene/all/
+previews/qa/*.png
+previews/film/film-audio.wav
+previews/film/raw-*.webm
+previews/film/flash-*.raw
+previews/film/rec-*/
+previews/audio/sanshui-film84.wav
